@@ -52,7 +52,7 @@ function TrackOrderContent() {
 
   return (
     <div className="bg-white">
-      <div className="bg-[#141415] text-[#ededed] border-b border-[#ededed]/[0.08]">
+      <div className="bg-[#0F0F10] text-[#ededed] border-b border-[#ededed]/[0.08]">
         <div className="mx-auto max-w-[1440px] px-6 py-12 lg:px-8">
           <p className="font-mono text-[12px] text-[#85858b]">
             Courier dispatch lookup
@@ -83,7 +83,7 @@ function TrackOrderContent() {
           </div>
           <button
             type="submit"
-            className="h-11 rounded-[8px] bg-[#171717] px-6 text-[14px] font-medium text-white hover:bg-[#262626]"
+            className="h-11 rounded-full bg-[#171717] px-6 text-[14px] font-medium text-white transition-colors hover:bg-[#e05a2b]"
           >
             Check status
           </button>

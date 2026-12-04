@@ -16,62 +16,63 @@ export default function BentoPromoMosaic() {
         <div className="mb-8 max-w-xl">
           <BlurText
             as="h2"
-            text="Featured hardware systems"
+            text="Workstation & studio systems"
             animateBy="words"
             direction="bottom"
-            delay={45}
-            stepDuration={0.3}
-            blur={5}
-            distance={14}
+            delay={40}
+            stepDuration={0.22}
+            blur={4}
+            distance={12}
             className="gap-x-[0.25em] text-[28px] sm:text-[34px] font-semibold leading-[1.15] tracking-[-0.02em] text-[#171717]"
           />
           <p className="mt-1.5 text-[14px] text-[#525252]">
-            Spatial audio, standalone VR, Matter smart locks, and full-frame
-            bodies in current Karachi stock
+            Acoustic speakers, Tandem OLED tablets, CNC mechanical keyboards,
+            and reference 4K monitors in Karachi stock
           </p>
         </div>
 
-        {/* Asymmetric 5-card grid wrapped in React Bits SpotlightCard */}
+        {/* Asymmetric 5-card grid: 1 dark acoustic anchor + 4 Studio Chalk hardware modules */}
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-12 lg:grid-rows-2 lg:h-[560px]">
-          {/* Card 1: Tall left card (4 cols, 2 rows) */}
+          {/* Card 1: Tall left dark anchor (4 cols, 2 rows) */}
           <SpotlightCard
             theme="dark"
             spotlightColor="#E05A2B"
-            intensity={0.16}
-            borderGlow={0.5}
-            spotlightSize={300}
-            className="!rounded-2xl !p-0 !bg-[#0F0F10] border border-[#EDEDED]/[0.08] lg:col-span-4 lg:row-span-2"
+            intensity={0.14}
+            borderGlow={0.4}
+            spotlightSize={280}
+            className="!rounded-2xl !p-0 !bg-[#19191B] border border-[#EDEDED]/[0.08] lg:col-span-4 lg:row-span-2"
           >
             <Link
               href="/product/sonos-era-300-spatial-speaker"
-              className="group relative flex h-full min-h-[360px] flex-col justify-between p-6 text-[#EDEDED] focus-visible:outline-[#EDEDED]"
+              className="group relative flex h-full min-h-[380px] flex-col justify-between overflow-hidden p-6 text-[#EDEDED] focus-visible:outline-[#EDEDED]"
             >
-              <img
-                src="https://images.unsplash.com/photo-1589003077984-894e133dabab?auto=format&fit=crop&w=900&q=85"
-                alt="Sonos Era 300 Dolby Atmos speaker"
-                loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover object-center opacity-55 transition-opacity duration-200 ease-unslop group-hover:opacity-65"
-              />
-              <div className="absolute inset-0 bg-gradient-to-b from-[#0F0F10]/90 via-[#0F0F10]/45 to-[#0F0F10]/90" />
-
               <div className="relative z-10">
                 <p className="font-mono text-[12px] text-[#A1A1A6] tabular-nums">
                   Sonos · MJ-006
                 </p>
                 <h3 className="mt-2 text-[24px] font-semibold leading-7 tracking-[-0.02em] text-[#EDEDED]">
-                  Smart Sound with Era 300 Atmos
+                  Sonos Era 300 Spatial Audio
                 </h3>
                 <p className="mt-2 max-w-xs text-[14px] leading-5 text-[#A1A1A6]">
-                  Six Class-D drivers with upward and lateral waveguides, Wi-Fi 6,
-                  and hardware mic disconnect.
+                  Six Class-D drivers with upward waveguides, Wi-Fi 6, and a
+                  hardware mic disconnect switch.
                 </p>
               </div>
 
-              <div className="relative z-10 flex items-center justify-between pt-6">
+              <div className="relative my-4 flex flex-1 items-center justify-center overflow-hidden">
+                <img
+                  src="/images/products/sonos-era-300.jpg"
+                  alt="Sonos Era 300 matte black speaker"
+                  loading="lazy"
+                  className="h-full max-h-[240px] w-full object-contain object-center transition-transform duration-300 ease-unslop group-hover:scale-105"
+                />
+              </div>
+
+              <div className="relative z-10 flex items-center justify-between pt-2">
                 <span className="font-mono text-[15px] font-medium text-[#EDEDED] tabular-nums">
                   {formatMoney(429, currency)}
                 </span>
-                <span className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#EDEDED] px-4 text-[12px] font-semibold text-[#0F0F10]">
+                <span className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#EDEDED] px-4 text-[12px] font-semibold text-[#0F0F10] transition-colors duration-150 ease-unslop group-hover:bg-white">
                   <span>Buy Now</span>
                   <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
                 </span>
@@ -80,166 +81,150 @@ export default function BentoPromoMosaic() {
           </SpotlightCard>
 
           {/* Card 2: Row 1 wide card (5 cols) */}
-          <SpotlightCard
-            theme="dark"
-            spotlightColor="#E05A2B"
-            intensity={0.14}
-            borderGlow={0.45}
-            spotlightSize={260}
-            className="!rounded-2xl !p-0 !bg-[#19191B] border border-[#EDEDED]/[0.08] lg:col-span-5"
+          <Link
+            href="/product/ipad-pro-13-m4-oled"
+            className="group flex min-h-[240px] items-stretch justify-between overflow-hidden rounded-2xl border border-[#171717]/[0.08] bg-[#F4F4F5] p-6 text-[#171717] transition-[border-color,background-color] duration-150 ease-unslop hover:border-[#171717]/[0.20] hover:bg-[#ECECEE] lg:col-span-5"
           >
-            <Link
-              href="/product/meta-quest-3s-256gb"
-              className="group relative flex h-full min-h-[240px] flex-col justify-between p-6 text-[#EDEDED] focus-visible:outline-[#EDEDED]"
-            >
-              <img
-                src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=900&q=85"
-                alt="Meta Quest 3S mixed reality headset"
-                loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover object-right opacity-55 transition-opacity duration-200 ease-unslop group-hover:opacity-65"
-              />
-              <div className="absolute inset-0 bg-gradient-to-r from-[#0F0F10]/95 via-[#0F0F10]/75 to-transparent" />
-
-              <div className="relative z-10 max-w-[72%]">
-                <p className="font-mono text-[12px] text-[#A1A1A6] tabular-nums">
-                  Meta · MJ-001
+            <div className="flex w-[56%] flex-col justify-between">
+              <div>
+                <p className="font-mono text-[12px] text-[#737373] tabular-nums">
+                  Apple · MJ-008
                 </p>
-                <h3 className="mt-1 text-[20px] font-semibold leading-6 text-[#EDEDED]">
-                  Quest 3S 256GB mixed reality
+                <h3 className="mt-1 text-[20px] font-semibold leading-6 text-[#171717]">
+                  iPad Pro 13-inch (M4)
                 </h3>
-                <p className="mt-1 text-[13px] text-[#A1A1A6]">
-                  Snapdragon XR2 Gen 2 with Touch Plus controllers
+                <p className="mt-1.5 text-[13px] leading-5 text-[#525252]">
+                  5.1mm Tandem OLED XDR display with M4 silicon and Thunderbolt 4
                 </p>
               </div>
 
-              <div className="relative z-10 flex items-center gap-3 pt-4">
-                <span className="inline-flex h-9 items-center gap-1.5 rounded-full border border-[#EDEDED]/[0.14] bg-[#232325] px-4 font-mono text-[12px] font-medium text-[#EDEDED] group-hover:bg-[#EDEDED] group-hover:text-[#0F0F10] transition-colors duration-150 ease-unslop tabular-nums">
-                  <span>{formatMoney(399, currency)}</span>
+              <div className="flex items-center justify-between gap-2 pt-4">
+                <span className="font-mono text-[15px] font-medium text-[#171717] tabular-nums">
+                  {formatMoney(1249, currency)}
+                </span>
+                <span className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#171717] px-4 text-[12px] font-medium text-white transition-colors duration-150 ease-unslop group-hover:bg-[#C2410C]">
+                  <span>Buy Now</span>
                   <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
                 </span>
               </div>
-            </Link>
-          </SpotlightCard>
+            </div>
+
+            <div className="flex w-[42%] shrink-0 items-center justify-center overflow-hidden">
+              <img
+                src="/images/products/ipad-pro-m4.jpg"
+                alt="iPad Pro 13-inch M4 Space Black"
+                loading="lazy"
+                className="h-full max-h-[200px] w-full object-contain object-center transition-transform duration-300 ease-unslop group-hover:scale-105"
+              />
+            </div>
+          </Link>
 
           {/* Card 3: Row 1 compact card (3 cols) */}
-          <SpotlightCard
-            theme="dark"
-            spotlightColor="#E05A2B"
-            intensity={0.14}
-            borderGlow={0.45}
-            spotlightSize={220}
-            className="!rounded-2xl !p-0 !bg-[#19191B] border border-[#EDEDED]/[0.08] lg:col-span-3"
+          <Link
+            href="/product/keychron-q1-max-wireless-keyboard"
+            className="group flex min-h-[240px] flex-col justify-between overflow-hidden rounded-2xl border border-[#171717]/[0.08] bg-[#F4F4F5] p-6 text-[#171717] transition-[border-color,background-color] duration-150 ease-unslop hover:border-[#171717]/[0.20] hover:bg-[#ECECEE] lg:col-span-3"
           >
-            <Link
-              href="/product/aqara-smart-lock-u200-matter"
-              className="group relative flex h-full min-h-[240px] flex-col justify-between p-6 text-[#EDEDED] focus-visible:outline-[#EDEDED]"
-            >
+            <div>
+              <p className="font-mono text-[12px] text-[#737373] tabular-nums">
+                Keychron · MJ-012
+              </p>
+              <h3 className="mt-1 text-[18px] font-semibold leading-6 text-[#171717]">
+                Keychron Q1 Max 75%
+              </h3>
+            </div>
+
+            <div className="my-2 flex flex-1 items-center justify-center overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=700&q=85"
-                alt="Aqara Smart Lock U200"
+                src="/images/products/keychron-q1-max.jpg"
+                alt="Keychron Q1 Max CNC wireless keyboard"
                 loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover object-center opacity-45 transition-opacity duration-200 ease-unslop group-hover:opacity-60"
+                className="h-full max-h-[115px] w-full object-contain object-center transition-transform duration-300 ease-unslop group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F0F10]/95 via-[#0F0F10]/65 to-[#0F0F10]/80" />
+            </div>
 
-              <div className="relative z-10">
-                <p className="font-mono text-[12px] text-[#A1A1A6] tabular-nums">
-                  Aqara · MJ-007
-                </p>
-                <h3 className="mt-1 text-[18px] font-semibold leading-6 text-[#EDEDED]">
-                  Smart Lock U200 Kit
-                </h3>
-              </div>
-
-              <div className="relative z-10 pt-4">
-                <span className="inline-flex h-9 items-center gap-1.5 rounded-full border border-[#EDEDED]/[0.14] bg-[#232325] px-4 font-mono text-[12px] font-medium text-[#EDEDED] tabular-nums group-hover:bg-[#EDEDED] group-hover:text-[#0F0F10] transition-colors duration-150 ease-unslop">
-                  <span>{formatMoney(229, currency)}</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
-                </span>
-              </div>
-            </Link>
-          </SpotlightCard>
+            <div className="flex items-center justify-between gap-2 pt-2">
+              <span className="font-mono text-[14px] font-medium text-[#171717] tabular-nums">
+                {formatMoney(209, currency)}
+              </span>
+              <span className="inline-flex h-8 items-center gap-1 rounded-full bg-[#171717] px-3.5 text-[12px] font-medium text-white transition-colors duration-150 ease-unslop group-hover:bg-[#C2410C]">
+                <span>Buy Now</span>
+                <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
+              </span>
+            </div>
+          </Link>
 
           {/* Card 4: Row 2 compact card (3 cols) */}
-          <SpotlightCard
-            theme="dark"
-            spotlightColor="#E05A2B"
-            intensity={0.14}
-            borderGlow={0.45}
-            spotlightSize={220}
-            className="!rounded-2xl !p-0 !bg-[#19191B] border border-[#EDEDED]/[0.08] lg:col-span-3"
+          <Link
+            href="/product/logitech-pro-x-superlight-2"
+            className="group flex min-h-[240px] flex-col justify-between overflow-hidden rounded-2xl border border-[#171717]/[0.08] bg-[#F4F4F5] p-6 text-[#171717] transition-[border-color,background-color] duration-150 ease-unslop hover:border-[#171717]/[0.20] hover:bg-[#ECECEE] lg:col-span-3"
           >
-            <Link
-              href="/product/iphone-16-pro-max-256gb"
-              className="group relative flex h-full min-h-[240px] flex-col justify-between p-6 text-[#EDEDED] focus-visible:outline-[#EDEDED]"
-            >
+            <div>
+              <p className="font-mono text-[12px] text-[#737373] tabular-nums">
+                Logitech · MJ-018
+              </p>
+              <h3 className="mt-1 text-[18px] font-semibold leading-6 text-[#171717]">
+                PRO X Superlight 2
+              </h3>
+            </div>
+
+            <div className="my-2 flex flex-1 items-center justify-center overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=700&q=85"
-                alt="iPhone 16 Pro Max"
+                src="/images/products/logitech-superlight-2.jpg"
+                alt="Logitech PRO X Superlight 2 wireless mouse"
                 loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover object-center opacity-45 transition-opacity duration-200 ease-unslop group-hover:opacity-60"
+                className="h-full max-h-[115px] w-full object-contain object-center transition-transform duration-300 ease-unslop group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0F0F10]/95 via-[#0F0F10]/60 to-[#0F0F10]/80" />
+            </div>
 
-              <div className="relative z-10">
-                <p className="font-mono text-[12px] text-[#A1A1A6] tabular-nums">
-                  Apple · MJ-004
-                </p>
-                <h3 className="mt-1 text-[18px] font-semibold leading-6 text-[#EDEDED]">
-                  iPhone 16 Pro Max
-                </h3>
-              </div>
-
-              <div className="relative z-10 pt-4">
-                <span className="inline-flex h-9 items-center gap-1.5 rounded-full border border-[#EDEDED]/[0.14] bg-[#232325] px-4 font-mono text-[12px] font-medium text-[#EDEDED] tabular-nums group-hover:bg-[#EDEDED] group-hover:text-[#0F0F10] transition-colors duration-150 ease-unslop">
-                  <span>{formatMoney(1199, currency)}</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
-                </span>
-              </div>
-            </Link>
-          </SpotlightCard>
+            <div className="flex items-center justify-between gap-2 pt-2">
+              <span className="font-mono text-[14px] font-medium text-[#171717] tabular-nums">
+                {formatMoney(139, currency)}
+              </span>
+              <span className="inline-flex h-8 items-center gap-1 rounded-full bg-[#171717] px-3.5 text-[12px] font-medium text-white transition-colors duration-150 ease-unslop group-hover:bg-[#C2410C]">
+                <span>Buy Now</span>
+                <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
+              </span>
+            </div>
+          </Link>
 
           {/* Card 5: Row 2 wide card (5 cols) */}
-          <SpotlightCard
-            theme="dark"
-            spotlightColor="#E05A2B"
-            intensity={0.14}
-            borderGlow={0.45}
-            spotlightSize={260}
-            className="!rounded-2xl !p-0 !bg-[#0F0F10] border border-[#EDEDED]/[0.08] lg:col-span-5"
+          <Link
+            href="/product/lg-ultrafine-32-4k-oled-monitor"
+            className="group flex min-h-[240px] items-stretch justify-between overflow-hidden rounded-2xl border border-[#171717]/[0.08] bg-[#F4F4F5] p-6 text-[#171717] transition-[border-color,background-color] duration-150 ease-unslop hover:border-[#171717]/[0.20] hover:bg-[#ECECEE] lg:col-span-5"
           >
-            <Link
-              href="/product/sony-alpha-a7-iv-mirrorless-camera"
-              className="group relative flex h-full min-h-[240px] flex-col justify-between p-6 text-[#EDEDED] focus-visible:outline-[#EDEDED]"
-            >
-              <img
-                src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85"
-                alt="Sony Alpha a7 IV full-frame camera"
-                loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover object-right opacity-55 transition-opacity duration-200 ease-unslop group-hover:opacity-65"
-              />
-              <div className="absolute inset-0 bg-gradient-to-r from-[#0F0F10]/95 via-[#0F0F10]/75 to-transparent" />
-
-              <div className="relative z-10 max-w-[72%]">
-                <p className="font-mono text-[12px] text-[#A1A1A6] tabular-nums">
-                  Sony · MJ-011
+            <div className="flex w-[56%] flex-col justify-between">
+              <div>
+                <p className="font-mono text-[12px] text-[#737373] tabular-nums">
+                  LG · MJ-014
                 </p>
-                <h3 className="mt-1 text-[20px] font-semibold leading-6 text-[#EDEDED]">
-                  Alpha a7 IV full-frame body
+                <h3 className="mt-1 text-[20px] font-semibold leading-6 text-[#171717]">
+                  UltraFine 32-inch 4K OLED
                 </h3>
-                <p className="mt-1 text-[13px] text-[#A1A1A6]">
-                  33MP BSI CMOS · 10-bit 4:2:2 4K 60p · 5-axis IBIS
+                <p className="mt-1.5 text-[13px] leading-5 text-[#525252]">
+                  99% DCI-P3 hardware-calibrated panel with 90W USB-C docking
                 </p>
               </div>
 
-              <div className="relative z-10 pt-4">
-                <span className="inline-flex h-9 items-center gap-1.5 rounded-full border border-[#EDEDED]/[0.14] bg-[#232325] px-4 font-mono text-[12px] font-medium text-[#EDEDED] tabular-nums group-hover:bg-[#EDEDED] group-hover:text-[#0F0F10] transition-colors duration-150 ease-unslop">
-                  <span>{formatMoney(2199, currency)}</span>
+              <div className="flex items-center justify-between gap-2 pt-4">
+                <span className="font-mono text-[15px] font-medium text-[#171717] tabular-nums">
+                  {formatMoney(899, currency)}
+                </span>
+                <span className="inline-flex h-9 items-center gap-1.5 rounded-full bg-[#171717] px-4 text-[12px] font-medium text-white transition-colors duration-150 ease-unslop group-hover:bg-[#C2410C]">
+                  <span>Buy Now</span>
                   <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
                 </span>
               </div>
-            </Link>
-          </SpotlightCard>
+            </div>
+
+            <div className="flex w-[42%] shrink-0 items-center justify-center overflow-hidden">
+              <img
+                src="/images/products/lg-ultrafine-oled.jpg"
+                alt="LG UltraFine 32-inch 4K OLED monitor"
+                loading="lazy"
+                className="h-full max-h-[200px] w-full object-contain object-center transition-transform duration-300 ease-unslop group-hover:scale-105"
+              />
+            </div>
+          </Link>
         </div>
       </div>
     </section>

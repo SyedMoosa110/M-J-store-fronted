@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import dynamic from "next/dynamic";
 import {
   MapPin,
   Phone,
@@ -13,11 +12,6 @@ import {
   Linkedin,
 } from "lucide-react";
 import { SITE_CONFIG, getWhatsAppOrderUrl } from "@/data/siteConfig";
-
-const TextPressure = dynamic(
-  () => import("@/components/react-bits/TextPressure"),
-  { ssr: false }
-);
 
 export default function Footer() {
   const [email, setEmail] = useState("");
@@ -125,7 +119,7 @@ export default function Footer() {
             <ul className="mt-4 space-y-2 text-[14px]">
               <li>
                 <Link
-                  href="/contact"
+                  href="/contact#showroom"
                   className="transition-colors duration-150 ease-unslop hover:text-[#EDEDED]"
                 >
                   About M&amp;J Store
@@ -141,7 +135,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/contact"
+                  href="/contact#shipping"
                   className="transition-colors duration-150 ease-unslop hover:text-[#EDEDED]"
                 >
                   2–5 day delivery policy
@@ -149,7 +143,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/contact"
+                  href="/contact#warranty"
                   className="transition-colors duration-150 ease-unslop hover:text-[#EDEDED]"
                 >
                   Warranty verification
@@ -157,7 +151,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link
-                  href="/contact"
+                  href="/contact#returns"
                   className="transition-colors duration-150 ease-unslop hover:text-[#EDEDED]"
                 >
                   7-day DOA replacement
@@ -265,10 +259,10 @@ export default function Footer() {
 
             <div className="mt-5 flex items-center gap-2">
               {[
-                { label: "Instagram", icon: Instagram, href: "https://instagram.com" },
-                { label: "X", icon: Twitter, href: "https://x.com" },
-                { label: "YouTube", icon: Youtube, href: "https://youtube.com" },
-                { label: "LinkedIn", icon: Linkedin, href: "https://linkedin.com" },
+                { label: "Instagram", icon: Instagram, href: "https://instagram.com/mjstore.pk" },
+                { label: "X", icon: Twitter, href: "https://x.com/mjstorepk" },
+                { label: "YouTube", icon: Youtube, href: "https://youtube.com/@mjstorepk" },
+                { label: "LinkedIn", icon: Linkedin, href: "https://linkedin.com/company/mjstorepk" },
               ].map(({ label, icon: Icon, href }) => (
                 <a
                   key={label}
@@ -282,25 +276,6 @@ export default function Footer() {
                 </a>
               ))}
             </div>
-          </div>
-        </div>
-
-        {/* Oversized Interactive Footer Brand Wordmark via React Bits TextPressure */}
-        <div
-          className="mt-14 hidden sm:block select-none overflow-hidden border-t border-[#EDEDED]/[0.06] pt-8"
-          aria-hidden="true"
-        >
-          <div className="h-24 md:h-28 w-full">
-            <TextPressure
-              text="M&J STORE"
-              width
-              weight
-              italic={false}
-              textColor="#5A5A64"
-              pressureColor="#EDEDED"
-              radius={0.45}
-              minFontSize={36}
-            />
           </div>
         </div>
       </div>
@@ -317,19 +292,19 @@ export default function Footer() {
           </p>
           <div className="flex items-center gap-6">
             <Link
-              href="/contact"
+              href="/contact#privacy"
               className="transition-colors duration-150 ease-unslop hover:text-[#EDEDED]"
             >
               Privacy
             </Link>
             <Link
-              href="/contact"
+              href="/contact#terms"
               className="transition-colors duration-150 ease-unslop hover:text-[#EDEDED]"
             >
               Terms
             </Link>
             <Link
-              href="/contact"
+              href="/contact#returns"
               className="transition-colors duration-150 ease-unslop hover:text-[#EDEDED]"
             >
               Warranty &amp; returns

@@ -25,27 +25,16 @@ export default function TopUtilityBar() {
             aria-hidden="true"
           />
           <span className="truncate sm:hidden">
-            Free COD{" "}
-            <span className="font-mono font-medium text-[#EDEDED]">
-              {currency === "PKR" ? "Rs 69.5k+" : "$250+"}
-            </span>
+            Free COD {currency === "PKR" ? "Rs 70k+" : "$250+"}
           </span>
           <span className="hidden truncate sm:inline">
-            Free Shipping{" "}
-            <bdi
-              dir="rtl"
-              lang="ur"
-              className="hidden md:inline font-urdu text-[12px] text-[#EDEDED] mx-1"
-            >
-              مفت ڈیلیوری
-            </bdi>
-            over{" "}
+            Free insured delivery over{" "}
             <span className="font-mono font-medium text-[#EDEDED]">
-              {currency === "PKR" ? "Rs 69,500" : "$250"}
+              {currency === "PKR" ? "Rs 70,000" : "$250"}
             </span>
             <span className="hidden lg:inline text-[#85858B]">
               {" "}
-              · 2–5 day nationwide COD from Karachi
+              · 2–5 day nationwide COD from Clifton, Karachi
             </span>
           </span>
         </p>

@@ -42,8 +42,8 @@ export default function ProductCard({ product }: ProductCardProps) {
   };
 
   return (
-    <article className="group flex flex-col">
-      {/* Blueprint rounded-2xl (16px) Apple-gray container + GlareHover + scale-105 */}
+    <article className="group flex h-full flex-col">
+      {/* Studio Chalk rounded-2xl (16px) container + subtle GlareHover */}
       <div className="relative aspect-square w-full overflow-hidden rounded-2xl border border-[#171717]/[0.08] bg-[#F4F4F5] transition-colors duration-150 ease-unslop group-hover:border-[#171717]/[0.18] group-hover:bg-[#ECECEE]">
         <GlareHover
           width="100%"
@@ -51,7 +51,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           borderRadius="16px"
           borderColor="transparent"
           glareColor="#ffffff"
-          glareOpacity={0.28}
+          glareOpacity={0.22}
           variant="sheen"
           mode="hover"
           rimGlint={false}
@@ -67,7 +67,7 @@ export default function ProductCard({ product }: ProductCardProps) {
               alt={product.title}
               onError={() => setImgSrc(FALLBACK_STUDIO_SVG)}
               loading="lazy"
-              className="h-full w-full object-cover object-center transition-transform duration-300 ease-unslop group-hover:scale-105"
+              className="h-full w-full object-cover object-center transition-transform duration-300 ease-unslop group-hover:scale-[1.03]"
             />
           </Link>
         </GlareHover>
@@ -75,7 +75,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         {/* Top-left white pill badge on discounted items */}
         {isOnSale && (
           <span className="pointer-events-none absolute left-3 top-3 z-10 rounded-full border border-[#171717]/[0.08] bg-white px-3 py-1 font-mono text-[11px] font-medium leading-none text-[#C2410C] shadow-subtle tabular-nums">
-            SALE -{discountPct}%
+            -{discountPct}%
           </span>
         )}
 
@@ -128,8 +128,8 @@ export default function ProductCard({ product }: ProductCardProps) {
         </div>
       </div>
 
-      {/* Product meta & PKR-first pricing */}
-      <div className="mt-3.5 flex flex-col gap-1">
+      {/* Product meta & PKR-first pricing with aligned footer row */}
+      <div className="mt-3.5 flex flex-1 flex-col gap-1">
         <div className="flex items-center justify-between gap-2 text-[12px] leading-4 text-[#737373]">
           <span className="truncate">{product.subTag}</span>
           <span className="shrink-0 font-mono tabular-nums">{product.sku}</span>
@@ -142,7 +142,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           {product.title}
         </Link>
 
-        <div className="mt-1 flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-auto pt-2 flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 font-mono tabular-nums">
             <span className="whitespace-nowrap text-[14px] font-medium text-[#171717]">
               {formatMoney(product.price, currency)}
@@ -166,23 +166,29 @@ export default function ProductCard({ product }: ProductCardProps) {
           </button>
         </div>
 
-        {product.colors.length > 1 && (
-          <div
-            className="mt-1 flex items-center gap-1.5"
-            aria-label={`Available finishes: ${product.colors
-              .map((c) => c.name)
-              .join(", ")}`}
-          >
-            {product.colors.map((c) => (
-              <span
-                key={c.name}
-                title={c.name}
-                className="h-2.5 w-2.5 rounded-full border border-[#171717]/20"
-                style={{ backgroundColor: c.hex }}
-              />
-            ))}
-          </div>
-        )}
+        <div className="mt-1.5 flex h-4 items-center gap-1.5">
+          {product.colors.length > 1 ? (
+            <div
+              className="flex items-center gap-1.5"
+              aria-label={`Available finishes: ${product.colors
+                .map((c) => c.name)
+                .join(", ")}`}
+            >
+              {product.colors.map((c) => (
+                <span
+                  key={c.name}
+                  title={c.name}
+                  className="h-2.5 w-2.5 rounded-full border border-[#171717]/20"
+                  style={{ backgroundColor: c.hex }}
+                />
+              ))}
+            </div>
+          ) : (
+            <span className="font-mono text-[11px] text-[#737373]">
+              {product.colors[0]?.name}
+            </span>
+          )}
+        </div>
       </div>
     </article>
   );

@@ -43,10 +43,11 @@ Muted text roles stay strictly neutral (`#525252` / `#737373` on light; `#A1A1A6
 - **Interface & Display:** `Plus Jakarta Sans` (`400`, `500`, `600`, `700`), sentence case everywhere, tight `-0.03em` tracking on `>= 40px` display headings, `0` tracking on small text.
 - **Technical Figures & SKUs:** `JetBrains Mono` (`400`, `500`) with `font-variant-numeric: tabular-nums` for `Rs` / `$` prices, countdown digits, and `MJ-XXX` SKU tags.
 - **Urdu Micro-Labels:** `Noto Nastaliq Urdu` (`400`, `600`) inside `<bdi dir="rtl" lang="ur">`, `letter-spacing: 0`, `line-height: 1.7`.
-- **Spacing & Radii:** Strict `4px` spacing grid; `rounded-2xl` (`16px`) on product image containers, promo cards, and Bento cards; `rounded-full` (`9999px`) on pill CTAs (`Buy Now`, `Explore More`, `View All`, `Subscribe`, `SALE` tags).
-- **Decisions Made:**
-  - Centralized WhatsApp number & Karachi store constants in `data/siteConfig.ts` (`whatsappNumber: "923008429910"`) so it can be updated in one line.
-  - Replaced `ScrollVelocity` / WebGL heavy effects with `prefers-reduced-motion` guards and off-screen `IntersectionObserver` pausing so Lighthouse performance and accessibility stay high.
+- **Typography & Geometry:** Strict `4px` spacing grid; `Plus Jakarta Sans` (`400`, `500`, `600`, `700`), `JetBrains Mono` (`tabular-nums`), and `Noto Nastaliq Urdu`; `rounded-2xl` (`16px`) cards and `rounded-full` pill buttons. Free delivery threshold synced at `$250 = Rs 70,000` (`PKR_RATE = 280`).
+- **Cohesive Product Photography (`public/images/`):** Replaced mismatched third-party stock images across all 20 SKUs, 5 category circles, Hero bench, Bento mosaic, Weekly deal, and Clifton showroom desk with 21 brand-accurate bespoke studio hardware renders (`hero-bench.jpg` + `public/images/products/*.jpg`), paired with `Studio Chalk` (`#F4F4F5`) surfaces so hardware cutouts integrate seamlessly without harsh dark rims or colored scrim clashes.
+- **Full `unslop` Craft Polish:**
+  - Removed heavy outer drop shadows under promo cards, thick black circular category rings, decorative `ClickSpark`, shimmer (`ShinyText`), elastic wobble (`Magnet`), and the vertically stretched hairline `TextPressure` footer glitch.
+  - Purged leftover ticker text (`"Await! · Smart Shopping · Shop More, Save More"`), pared promo badges down from 15/20 SKUs to 4 authentic markdowns, corrected the sealed-box warranty card contradiction in testimonials, standardized all 5 Bento tiles onto one price + pill pattern, anchored all footer policy links to dedicated `/contact#shipping`, `#warranty`, `#returns`, `#privacy`, and `#terms` cards, and updated Navbar `"Featured"` to link to `/shop?sort=recommended`.
 
 ---
 

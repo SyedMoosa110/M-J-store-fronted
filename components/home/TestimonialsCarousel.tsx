@@ -30,13 +30,13 @@ export default function TestimonialsCarousel() {
           <div>
             <BlurText
               as="h2"
-              text="Our Client's Happiness"
+              text="Customer dispatch notes"
               animateBy="words"
               direction="bottom"
-              delay={45}
-              stepDuration={0.3}
-              blur={5}
-              distance={14}
+              delay={40}
+              stepDuration={0.22}
+              blur={4}
+              distance={12}
               className="gap-x-[0.25em] text-[28px] sm:text-[34px] font-semibold leading-[1.15] tracking-[-0.02em] text-[#171717]"
             />
             <p className="mt-1.5 text-[14px] text-[#525252]">
@@ -80,10 +80,10 @@ export default function TestimonialsCarousel() {
             >
               <div>
                 <div className="flex items-center justify-between font-mono text-[12px] text-[#737373] tabular-nums">
-                  <span>{review.rating}.0 / 5.0</span>
+                  <span>{review.rating.toFixed(1)} / 5.0</span>
                   <span className="inline-flex items-center gap-1 text-[#16A34A]">
                     <Check className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
-                    <span>Verified order</span>
+                    <span>Verified delivery</span>
                   </span>
                 </div>
 

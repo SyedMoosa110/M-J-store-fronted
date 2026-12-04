@@ -78,9 +78,9 @@ export default function QuickViewModal() {
         <div className="grid grid-cols-1 gap-6 md:grid-cols-12 md:gap-8">
           {/* Gallery */}
           <div className="md:col-span-6">
-            <div className="relative aspect-square overflow-hidden rounded-[12px] border border-[#171717]/[0.08] bg-[#f4f4f5]">
+            <div className="relative aspect-square overflow-hidden rounded-2xl border border-[#171717]/[0.08] bg-[#f4f4f5]">
               {isOnSale && (
-                <span className="absolute left-3 top-3 z-10 rounded-[6px] border border-[#171717]/[0.08] bg-white/95 px-2 py-1 font-mono text-[11px] font-medium text-[#c2410c] tabular-nums">
+                <span className="absolute left-3 top-3 z-10 rounded-full border border-[#171717]/[0.08] bg-white px-2.5 py-1 font-mono text-[11px] font-medium text-[#c2410c] tabular-nums">
                   -{discountPct}%
                 </span>
               )}
@@ -241,7 +241,7 @@ export default function QuickViewModal() {
                       true
                     );
                   }}
-                  className="inline-flex h-10 flex-1 items-center justify-center gap-2 rounded-[8px] bg-[#171717] px-4 text-[13px] font-medium text-white transition-colors duration-150 ease-unslop hover:bg-[#262626] active:scale-[0.98]"
+                  className="inline-flex h-10 flex-1 items-center justify-center gap-2 rounded-full bg-[#171717] px-5 text-[13px] font-medium text-white transition-colors duration-150 ease-unslop hover:bg-[#e05a2b] active:scale-[0.98]"
                 >
                   <ShoppingBag className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
                   <span>Add to bag</span>
@@ -254,10 +254,10 @@ export default function QuickViewModal() {
                     isWishlisted ? "Remove from saved items" : "Save item"
                   }
                   onClick={() => toggleWishlist(quickViewProduct.id)}
-                  className={`flex h-10 w-10 items-center justify-center rounded-[8px] border transition-colors duration-150 ease-unslop ${
+                  className={`flex h-10 w-10 items-center justify-center rounded-full border transition-colors duration-150 ease-unslop ${
                     isWishlisted
-                      ? "border-[#171717] bg-[#171717] text-white"
-                      : "border-[#171717]/[0.12] bg-white text-[#525252] hover:text-[#171717]"
+                      ? "border-[#e05a2b] bg-[#e05a2b] text-white"
+                      : "border-[#171717]/[0.12] bg-white text-[#525252] hover:border-[#e05a2b] hover:text-[#c2410c]"
                   }`}
                 >
                   <Heart

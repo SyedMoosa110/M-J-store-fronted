@@ -52,7 +52,7 @@ interface StoreState {
   clearToast: () => void;
 }
 
-export const PKR_RATE = 278;
+export const PKR_RATE = 280;
 export const FREE_SHIPPING_THRESHOLD_USD = 250;
 
 export function formatMoney(amountUsd: number, currency: CurrencyCode): string {

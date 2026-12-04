@@ -13,7 +13,6 @@ import QuickViewModal from "@/components/product/QuickViewModal";
 import Footer from "@/components/layout/Footer";
 import ToastBanner from "@/components/ui/ToastBanner";
 import WhatsAppFloat from "@/components/ui/WhatsAppFloat";
-import DesktopClickSpark from "@/components/ui/DesktopClickSpark";
 
 const jakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -60,22 +59,20 @@ export default function RootLayout({
           Skip to main content
         </a>
 
-        <DesktopClickSpark>
-          <TopUtilityBar />
-          <Navbar />
+        <TopUtilityBar />
+        <Navbar />
 
-          <SearchModal />
-          <CartDrawer />
-          <QuickViewModal />
-          <ToastBanner />
-          <WhatsAppFloat />
+        <SearchModal />
+        <CartDrawer />
+        <QuickViewModal />
+        <ToastBanner />
+        <WhatsAppFloat />
 
-          <main id="main-content" tabIndex={-1} className="min-h-screen outline-none">
-            {children}
-          </main>
+        <main id="main-content" tabIndex={-1} className="min-h-screen outline-none">
+          {children}
+        </main>
 
-          <Footer />
-        </DesktopClickSpark>
+        <Footer />
       </body>
     </html>
   );

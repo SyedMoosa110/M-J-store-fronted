@@ -131,15 +131,11 @@ export default function Navbar() {
             Shop
           </Link>
           <Link
-            href="/product/sony-wh-1000xm5-wireless-headphones"
-            aria-current={pathname.startsWith("/product") ? "page" : undefined}
-            className={`rounded-[6px] px-1 py-1 transition-colors duration-150 ease-unslop focus-visible:outline-[#ededed] ${
-              pathname.startsWith("/product")
-                ? "font-medium text-[#ededed]"
-                : "text-[#a1a1a6] hover:text-[#ededed]"
-            }`}
+            href="/shop?sort=recommended"
+            aria-current={pathname === "/shop" ? undefined : undefined}
+            className="rounded-[6px] px-1 py-1 text-[#a1a1a6] transition-colors duration-150 ease-unslop hover:text-[#ededed] focus-visible:outline-[#ededed]"
           >
-            Products
+            Featured
           </Link>
 
           <div

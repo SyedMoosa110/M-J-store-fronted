@@ -5,7 +5,7 @@ import { Pause, Play } from "lucide-react";
 import ScrollVelocity from "@/components/react-bits/ScrollVelocity";
 
 const TICKER_LINE =
-  "Await! · Smart Shopping · Shop More, Save More · Cash on Delivery across Pakistan · 2–5 Day Karachi Dispatch";
+  "Clifton Block 4 Showroom, Karachi · Same-Day Local Courier · Nationwide 2–5 Day COD · Serial-Verified Retail Units";
 
 export default function MarqueeTicker() {
   const [manualPaused, setManualPaused] = useState(false);

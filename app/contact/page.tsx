@@ -100,7 +100,7 @@ export default function ContactPage() {
                 Send an inquiry
               </h2>
               <p className="mt-1 text-[14px] text-[#525252]">
-                Our Lahore desk replies within two business hours
+                Our Clifton, Karachi desk replies within two business hours
               </p>
 
               {submitted ? (
@@ -189,6 +189,55 @@ export default function ContactPage() {
               )}
             </div>
           </div>
+        </div>
+
+        {/* Store Policy Sections linked directly from Footer anchors */}
+        <div
+          id="showroom"
+          className="mt-16 grid grid-cols-1 gap-6 border-t border-[#171717]/[0.08] pt-12 md:grid-cols-2 lg:grid-cols-4"
+        >
+          <section id="shipping" className="rounded-2xl border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
+            <h3 className="text-[15px] font-semibold text-[#171717]">
+              2–5 day delivery policy
+            </h3>
+            <p className="mt-2 text-[13px] leading-5 text-[#525252]">
+              Orders placed before 17:00 PKT qualify for same-day Clifton rider
+              handover in Karachi. Nationwide insured COD dispatches arrive in
+              2–5 business days, free over Rs 70,000.
+            </p>
+          </section>
+
+          <section id="warranty" className="rounded-2xl border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
+            <h3 className="text-[15px] font-semibold text-[#171717]">
+              Warranty verification
+            </h3>
+            <p className="mt-2 text-[13px] leading-5 text-[#525252]">
+              Every sealed box ships with its matching manufacturer serial
+              number printed on your GST warranty invoice so official coverage
+              can be verified before unsealing.
+            </p>
+          </section>
+
+          <section id="returns" className="rounded-2xl border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
+            <h3 className="text-[15px] font-semibold text-[#171717]">
+              7-day DOA replacement
+            </h3>
+            <p className="mt-2 text-[13px] leading-5 text-[#525252]">
+              Dead-on-arrival units with original retail packaging and matching
+              serial invoice are eligible for immediate 7-day replacement from
+              our Clifton Block 4 showroom.
+            </p>
+          </section>
+
+          <section id="privacy" className="rounded-2xl border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
+            <h3 id="terms" className="text-[15px] font-semibold text-[#171717]">
+              Privacy &amp; terms
+            </h3>
+            <p className="mt-2 text-[13px] leading-5 text-[#525252]">
+              Order contact details are used solely for courier dispatch,
+              serial-number warranty registration, and WhatsApp tracking updates.
+            </p>
+          </section>
         </div>
       </div>
     </div>
