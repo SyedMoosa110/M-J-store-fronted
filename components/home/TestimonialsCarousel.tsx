@@ -3,8 +3,6 @@
 import React, { useState } from "react";
 import { ChevronLeft, ChevronRight, Check } from "lucide-react";
 import { TESTIMONIALS } from "@/data/products";
-import BlurText from "@/components/react-bits/BlurText";
-import AnimatedContent from "@/components/react-bits/AnimatedContent";
 
 export default function TestimonialsCarousel() {
   const [startIndex, setStartIndex] = useState(0);
@@ -28,17 +26,9 @@ export default function TestimonialsCarousel() {
       <div className="mx-auto max-w-[1440px] px-6 lg:px-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <BlurText
-              as="h2"
-              text="Customer dispatch notes"
-              animateBy="words"
-              direction="bottom"
-              delay={40}
-              stepDuration={0.22}
-              blur={4}
-              distance={12}
-              className="gap-x-[0.25em] text-[28px] sm:text-[34px] font-semibold leading-[1.15] tracking-[-0.02em] text-[#171717]"
-            />
+            <h2 className="text-[28px] sm:text-[34px] font-medium leading-[1.15] tracking-[-0.02em] text-[#171717]">
+              Customer dispatch notes
+            </h2>
             <p className="mt-1.5 text-[14px] text-[#525252]">
               Notes from recent Cash on Delivery and prepaid shipments dispatched
               from Karachi across Pakistan
@@ -50,7 +40,7 @@ export default function TestimonialsCarousel() {
               type="button"
               onClick={handlePrev}
               aria-label="Previous reviews"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-[#171717]/[0.14] bg-white text-[#525252] transition-colors duration-150 ease-unslop hover:bg-[#171717] hover:text-white"
+              className="flex h-9 w-9 items-center justify-center rounded-[8px] border border-[#171717]/[0.12] bg-white text-[#525252] transition-colors duration-150 ease-unslop hover:bg-[#F4F4F5] hover:text-[#171717]"
             >
               <ChevronLeft className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
             </button>
@@ -58,25 +48,18 @@ export default function TestimonialsCarousel() {
               type="button"
               onClick={handleNext}
               aria-label="Next reviews"
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-[#171717]/[0.14] bg-white text-[#525252] transition-colors duration-150 ease-unslop hover:bg-[#171717] hover:text-white"
+              className="flex h-9 w-9 items-center justify-center rounded-[8px] border border-[#171717]/[0.12] bg-white text-[#525252] transition-colors duration-150 ease-unslop hover:bg-[#F4F4F5] hover:text-[#171717]"
             >
               <ChevronRight className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
             </button>
           </div>
         </div>
 
-        <AnimatedContent
-          key={startIndex}
-          distance={14}
-          duration={0.4}
-          stagger={0.05}
-          trigger="mount"
-          className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3"
-        >
+        <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-3">
           {visibleReviews.map((review) => (
             <article
               key={review.id}
-              className="flex flex-col justify-between rounded-2xl border border-[#171717]/[0.08] bg-[#FAFAFA] p-6"
+              className="flex flex-col justify-between rounded-[14px] border border-[#171717]/[0.08] bg-[#FAFAFA] p-6"
             >
               <div>
                 <div className="flex items-center justify-between font-mono text-[12px] text-[#737373] tabular-nums">
@@ -87,7 +70,7 @@ export default function TestimonialsCarousel() {
                   </span>
                 </div>
 
-                <h3 className="mt-3 text-[16px] font-semibold leading-6 text-[#171717]">
+                <h3 className="mt-3 text-[16px] font-medium leading-6 text-[#171717]">
                   {review.title}
                 </h3>
 
@@ -97,7 +80,7 @@ export default function TestimonialsCarousel() {
               </div>
 
               <div className="mt-6 flex items-center gap-3 border-t border-[#171717]/[0.08] pt-4">
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#171717]/[0.08] bg-white font-mono text-[11px] font-medium text-[#171717]">
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[8px] border border-[#171717]/[0.08] bg-white font-mono text-[11px] font-medium text-[#171717]">
                   {review.avatar}
                 </div>
                 <div className="min-w-0">
@@ -111,7 +94,7 @@ export default function TestimonialsCarousel() {
               </div>
             </article>
           ))}
-        </AnimatedContent>
+        </div>
       </div>
     </section>
   );

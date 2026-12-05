@@ -3,7 +3,6 @@ import {
   Plus_Jakarta_Sans,
   JetBrains_Mono,
   Noto_Nastaliq_Urdu,
-  Caveat,
 } from "next/font/google";
 import "./globals.css";
 import TopUtilityBar from "@/components/layout/TopUtilityBar";
@@ -36,13 +35,6 @@ const notoUrdu = Noto_Nastaliq_Urdu({
   display: "swap",
 });
 
-const caveatScript = Caveat({
-  subsets: ["latin"],
-  weight: ["600", "700"],
-  variable: "--font-script",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
   title: "M&J Store — Audio, Cameras & Workstations | Karachi & Nationwide COD",
   description:
@@ -57,7 +49,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${jakartaSans.variable} ${jetbrainsMono.variable} ${notoUrdu.variable} ${caveatScript.variable}`}
+      className={`${jakartaSans.variable} ${jetbrainsMono.variable} ${notoUrdu.variable}`}
     >
       <body className="font-sans antialiased bg-white text-[#171717] selection:bg-[#171717] selection:text-white">
         <a

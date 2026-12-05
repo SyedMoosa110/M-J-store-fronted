@@ -42,15 +42,13 @@ export default function WhatsAppFloat() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Order via WhatsApp (Karachi desk)"
-      className={`fixed right-5 z-30 inline-flex h-11 items-center gap-2 rounded-full border border-[#ededed]/[0.14] bg-[#0F0F10] px-4 text-[13px] font-medium text-[#EDEDED] shadow-floating transition-[background-color,border-color,transform] duration-150 ease-unslop hover:border-[#F97316] hover:bg-[#19191B] active:scale-[0.98] focus-visible:outline-[#F97316] ${
+      className={`fixed right-5 z-30 inline-flex h-10 items-center gap-2 rounded-[8px] border border-[#EDEDED]/[0.12] bg-[#141415] px-3.5 text-[13px] font-medium text-[#EDEDED] shadow-floating transition-[background-color,border-color,transform] duration-150 ease-unslop hover:border-[#EDEDED]/[0.24] hover:bg-[#19191B] active:scale-[0.98] focus-visible:outline-[#E05A2B] ${
         isPdp ? "bottom-20 sm:bottom-6" : "bottom-5 sm:bottom-6"
       }`}
     >
-      <span className="relative flex h-2 w-2 shrink-0" aria-hidden="true">
-        <span className="h-2 w-2 rounded-full bg-[#F97316]" />
-      </span>
-      <MessageCircle className="h-4 w-4 text-[#EDEDED]" strokeWidth={1.5} aria-hidden="true" />
-      <span className="hidden sm:inline">WhatsApp Desk</span>
+      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#E05A2B]" aria-hidden="true" />
+      <MessageCircle className="h-4 w-4 text-[#A1A1A6]" strokeWidth={1.5} aria-hidden="true" />
+      <span className="hidden sm:inline">WhatsApp desk</span>
     </a>
   );
 }

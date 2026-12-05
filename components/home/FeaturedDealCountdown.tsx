@@ -5,7 +5,6 @@ import Link from "next/link";
 import { ArrowRight, ShoppingBag } from "lucide-react";
 import { PRODUCTS } from "@/data/products";
 import { useStore, formatMoney } from "@/store/useStore";
-import Counter from "@/components/react-bits/Counter";
 
 interface TimeLeft {
   days: number;
@@ -13,6 +12,8 @@ interface TimeLeft {
   mins: number;
   secs: number;
 }
+
+const pad2 = (n: number) => String(n).padStart(2, "0");
 
 export default function FeaturedDealCountdown() {
   const { currency, addToCart } = useStore();
@@ -47,16 +48,16 @@ export default function FeaturedDealCountdown() {
   return (
     <section className="bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-[1440px] px-6 lg:px-8">
-        <div className="grid grid-cols-1 items-center gap-8 rounded-2xl border border-[#171717]/[0.08] bg-[#F4F4F5] p-6 sm:p-8 lg:grid-cols-12 lg:gap-12">
+        <div className="grid grid-cols-1 items-center gap-8 rounded-[16px] border border-[#171717]/[0.08] bg-[#F4F4F5] p-6 sm:p-8 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-6">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-[#171717]/[0.08] bg-white">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[12px] border border-[#171717]/[0.08] bg-white">
               <img
                 src="/images/products/sony-a7-iv.jpg"
                 alt="Sony Alpha a7 IV full-frame mirrorless camera body"
                 loading="lazy"
-                className="h-full w-full object-contain object-center p-4"
+                className="h-full w-full object-contain object-center p-6"
               />
-              <span className="absolute left-3.5 top-3.5 rounded-full border border-[#171717]/[0.08] bg-[#F4F4F5] px-3 py-1 font-mono text-[11px] font-medium text-[#C2410C] tabular-nums">
+              <span className="absolute left-3 top-3 rounded-[6px] border border-[#171717]/[0.08] bg-[#F4F4F5] px-2.5 py-1 font-mono text-[11px] font-medium text-[#C2410C] tabular-nums">
                 Weekly allocation · -12%
               </span>
             </div>
@@ -67,7 +68,7 @@ export default function FeaturedDealCountdown() {
               SKU MJ-011 · 1-year warranty · Sealed body + battery + strap
             </p>
 
-            <h2 className="mt-2 text-[28px] sm:text-[36px] font-semibold leading-[1.12] tracking-[-0.02em] text-[#171717]">
+            <h2 className="mt-2 text-[28px] sm:text-[36px] font-medium leading-[1.12] tracking-[-0.02em] text-[#171717]">
               Sony Alpha a7 IV Body
             </h2>
 
@@ -86,9 +87,8 @@ export default function FeaturedDealCountdown() {
               </span>
             </div>
 
-            {/* React Bits rolling digit Counter across the 4 live boxes */}
             <div
-              className="mt-6 grid max-w-sm grid-cols-4 gap-2.5"
+              className="mt-6 grid max-w-sm grid-cols-4 gap-2"
               aria-label="Weekly deal countdown"
             >
               {[
@@ -99,20 +99,11 @@ export default function FeaturedDealCountdown() {
               ].map((unit) => (
                 <div
                   key={unit.label}
-                  className="flex flex-col items-center justify-center rounded-2xl border border-[#171717]/[0.08] bg-white py-3.5 px-2"
+                  className="flex flex-col items-center justify-center rounded-[10px] border border-[#171717]/[0.08] bg-white py-3 px-2"
                 >
-                  <Counter
-                    value={unit.value}
-                    minDigits={2}
-                    direction="down"
-                    duration={0.42}
-                    bounce={0.1}
-                    motionBlur={false}
-                    fontSize={24}
-                    fontWeight={600}
-                    textColor="#171717"
-                    className="font-mono"
-                  />
+                  <span className="font-mono text-[22px] font-medium leading-none text-[#171717] tabular-nums">
+                    {pad2(unit.value)}
+                  </span>
                   <span className="mt-1.5 text-[12px] text-[#737373]">
                     {unit.label}
                   </span>
@@ -125,7 +116,7 @@ export default function FeaturedDealCountdown() {
                 <button
                   type="button"
                   onClick={() => addToCart(dealProduct, 1)}
-                  className="inline-flex h-11 items-center gap-2 rounded-full bg-[#171717] px-6 text-[14px] font-medium text-white transition-[background-color,transform] duration-150 ease-unslop hover:bg-[#C2410C] active:scale-[0.98]"
+                  className="inline-flex h-11 items-center gap-2 rounded-[8px] bg-[#171717] px-5 text-[14px] font-medium text-white transition-[background-color,transform] duration-150 ease-unslop hover:bg-[#262626] active:scale-[0.98]"
                 >
                   <ShoppingBag className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
                   <span>Add to bag</span>
@@ -134,7 +125,7 @@ export default function FeaturedDealCountdown() {
 
               <Link
                 href="/product/sony-alpha-a7-iv-mirrorless-camera"
-                className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[#171717] underline underline-offset-4 transition-colors hover:text-[#C2410C]"
+                className="inline-flex items-center gap-1.5 text-[14px] font-medium text-[#171717] underline underline-offset-4 transition-colors duration-150 ease-unslop hover:text-[#C2410C]"
               >
                 <span>View full specs</span>
                 <ArrowRight className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />

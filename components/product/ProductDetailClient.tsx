@@ -19,8 +19,6 @@ import { Product } from "@/data/products";
 import { getWhatsAppOrderUrl } from "@/data/siteConfig";
 import { useStore, formatMoney } from "@/store/useStore";
 import ProductCard from "@/components/product/ProductCard";
-import BlurText from "@/components/react-bits/BlurText";
-import GlareHover from "@/components/react-bits/GlareHover";
 
 interface ProductDetailClientProps {
   product: Product;
@@ -148,31 +146,18 @@ export default function ProductDetailClient({
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Gallery */}
           <div className="lg:col-span-6">
-            <div className="relative aspect-square overflow-hidden rounded-2xl border border-[#171717]/[0.08] bg-[#f4f4f5]">
+            <div className="relative aspect-square overflow-hidden rounded-[14px] border border-[#171717]/[0.08] bg-[#f4f4f5] p-6">
               {isOnSale && (
-                <span className="absolute left-3.5 top-3.5 z-10 rounded-full border border-[#c2410c]/20 bg-white/95 px-3 py-1 font-mono text-[11px] font-medium text-[#c2410c] tabular-nums">
+                <span className="absolute left-3.5 top-3.5 z-10 rounded-[6px] border border-[#171717]/[0.08] bg-white px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#c2410c] tabular-nums">
                   -{discountPercent}%
                 </span>
               )}
 
-              <GlareHover
-                width="100%"
-                height="100%"
-                background="transparent"
-                borderRadius="16px"
-                borderColor="transparent"
-                glareColor="#ffffff"
-                glareOpacity={0.22}
-                glareSize={260}
-                transitionDuration={600}
-                className="!block h-full w-full"
-              >
-                <img
-                  src={product.images[activeImage] || product.images[0]}
-                  alt={`${product.title} view ${activeImage + 1}`}
-                  className="h-full w-full object-cover object-center transition-opacity duration-200"
-                />
-              </GlareHover>
+              <img
+                src={product.images[activeImage] || product.images[0]}
+                alt={`${product.title} view ${activeImage + 1}`}
+                className="h-full w-full object-contain object-center"
+              />
             </div>
 
             {product.images.length > 1 && (
@@ -184,16 +169,16 @@ export default function ProductDetailClient({
                     aria-pressed={activeImage === idx}
                     onClick={() => setActiveImage(idx)}
                     aria-label={`View photo ${idx + 1} of ${product.images.length}`}
-                    className={`h-20 w-20 shrink-0 overflow-hidden rounded-xl border bg-[#f4f4f5] transition-all duration-150 ease-unslop ${
+                    className={`h-20 w-20 shrink-0 overflow-hidden rounded-[8px] border bg-[#f4f4f5] p-2 transition-opacity duration-150 ease-unslop ${
                       activeImage === idx
-                        ? "border-[#e05a2b] opacity-100 ring-1 ring-[#e05a2b]/30"
+                        ? "border-[#171717] opacity-100"
                         : "border-[#171717]/[0.08] opacity-65 hover:opacity-100"
                     }`}
                   >
                     <img
                       src={imgUrl}
                       alt=""
-                      className="h-full w-full object-cover"
+                      className="h-full w-full object-contain"
                     />
                   </button>
                 ))}
@@ -204,7 +189,7 @@ export default function ProductDetailClient({
           {/* Info & Controls */}
           <div className="flex flex-col lg:col-span-6">
             <div className="flex flex-wrap items-center gap-2 font-mono text-[12px] text-[#737373] tabular-nums">
-              <span className="rounded-full border border-[#171717]/[0.08] bg-[#f4f4f5] px-2.5 py-0.5 text-[#171717]">
+              <span className="rounded-[6px] border border-[#171717]/[0.08] bg-[#f4f4f5] px-2 py-0.5 text-[#171717]">
                 SKU {product.sku}
               </span>
               <span>·</span>
@@ -218,15 +203,9 @@ export default function ProductDetailClient({
               </span>
             </div>
 
-            <BlurText
-              as="h1"
-              key={product.id}
-              text={product.title}
-              delay={40}
-              animateBy="words"
-              direction="bottom"
-              className="mt-3 text-[28px] font-medium leading-[1.15] tracking-[-0.02em] text-[#171717] sm:text-[36px]"
-            />
+            <h1 className="mt-3 text-[28px] font-medium leading-[1.15] tracking-[-0.02em] text-[#171717] sm:text-[36px]">
+              {product.title}
+            </h1>
 
             <div className="mt-2 flex items-center gap-2 text-[13px] text-[#525252]">
               <span className="font-mono font-medium text-[#171717] tabular-nums">

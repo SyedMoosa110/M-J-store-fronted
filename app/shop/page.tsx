@@ -15,7 +15,6 @@ import {
 } from "lucide-react";
 import { PRODUCTS, CATEGORIES } from "@/data/products";
 import ProductCard from "@/components/product/ProductCard";
-import BlurText from "@/components/react-bits/BlurText";
 import { useStore, formatMoney } from "@/store/useStore";
 import { useFocusTrap } from "@/hooks/useFocusTrap";
 
@@ -344,24 +343,14 @@ function ShopContent() {
             )}
           </nav>
 
-          <div className="mt-3 flex flex-wrap items-center gap-2.5">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-[#e05a2b]/35 bg-[#e05a2b]/10 px-3 py-1 font-mono text-[11px] text-[#ff936d]">
-              Karachi Warehouse Stock
-            </span>
-            <bdi dir="rtl" lang="ur" className="font-urdu text-[15px] leading-relaxed text-[#a1a1a6]">
-              اصل وارنٹی · ملک بھر میں کیش آن ڈیلیوری
-            </bdi>
-          </div>
+          <p className="mt-3 inline-flex items-center gap-2 font-mono text-[12px] text-[#a1a1a6]">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#e05a2b]" aria-hidden="true" />
+            <span>Clifton, Karachi stock · 2–5 day nationwide COD</span>
+          </p>
 
-          <BlurText
-            as="h1"
-            key={selectedCategory}
-            text={selectedCategory === "All" ? "Hardware catalog" : selectedCategory}
-            delay={45}
-            animateBy="words"
-            direction="bottom"
-            className="mt-3 text-[28px] font-medium leading-[1.15] tracking-[-0.02em] text-[#ededed] sm:text-[36px]"
-          />
+          <h1 className="mt-2.5 text-[28px] font-medium leading-[1.15] tracking-[-0.02em] text-[#ededed] sm:text-[36px]">
+            {selectedCategory === "All" ? "Hardware catalog" : selectedCategory}
+          </h1>
           <p className="mt-2 max-w-xl text-[14px] text-[#a1a1a6]">
             Factory-sealed audio, optical, computer, and home hardware dispatched
             across Pakistan in 2–5 business days from Clifton, Karachi

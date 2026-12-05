@@ -29,7 +29,7 @@ export default function Footer() {
       <div className="mx-auto max-w-[1440px] px-6 pt-16 pb-10 lg:px-8">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-lg">
-            <h3 className="text-[24px] sm:text-[28px] font-semibold leading-[1.15] tracking-[-0.02em] text-[#EDEDED]">
+            <h3 className="text-[24px] sm:text-[28px] font-medium leading-[1.15] tracking-[-0.02em] text-[#EDEDED]">
               Restock notices and new hardware arrivals
             </h3>
             <p className="mt-2 text-[14px] leading-5 text-[#A1A1A6]">
@@ -39,14 +39,14 @@ export default function Footer() {
 
           <div className="w-full max-w-md">
             {subscribed ? (
-              <div className="flex h-12 items-center gap-2.5 rounded-full border border-[#4CC38A]/30 bg-[#19191B] px-5 text-[13px] text-[#4CC38A]">
+              <div className="flex h-11 items-center gap-2.5 rounded-[10px] border border-[#4CC38A]/30 bg-[#19191B] px-4 text-[13px] text-[#4CC38A]">
                 <Check className="h-4 w-4 shrink-0" strokeWidth={1.5} />
                 <span>Saved — you will receive Karachi warehouse updates</span>
               </div>
             ) : (
               <form
                 onSubmit={handleSubscribe}
-                className="flex items-center gap-2 rounded-full border border-[#EDEDED]/[0.12] bg-[#19191B] p-1.5 pl-4"
+                className="flex items-center gap-2 rounded-[10px] border border-[#EDEDED]/[0.10] bg-[#19191B] p-1.5 pl-3.5"
               >
                 <label htmlFor="newsletter-email" className="sr-only">
                   Email address for restock notices
@@ -58,11 +58,11 @@ export default function Footer() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Email address"
-                  className="h-9 flex-1 bg-transparent text-[14px] text-[#EDEDED] placeholder:text-[#85858B] focus:outline-none focus-visible:outline-[#EDEDED]"
+                  className="h-8 flex-1 bg-transparent text-[14px] text-[#EDEDED] placeholder:text-[#85858B] focus:outline-none focus-visible:outline-[#EDEDED]"
                 />
                 <button
                   type="submit"
-                  className="h-9 shrink-0 rounded-full bg-[#EDEDED] px-6 text-[13px] font-semibold text-[#0F0F10] transition-[background-color,transform] duration-150 ease-unslop hover:bg-white active:scale-[0.98] focus-visible:outline-[#EDEDED]"
+                  className="h-8 shrink-0 rounded-[6px] bg-[#EDEDED] px-4 text-[13px] font-medium text-[#0F0F10] transition-[background-color,transform] duration-150 ease-unslop hover:bg-white active:scale-[0.98] focus-visible:outline-[#EDEDED]"
                 >
                   Subscribe
                 </button>
