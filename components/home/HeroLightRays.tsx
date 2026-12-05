@@ -41,17 +41,17 @@ export default function HeroLightRays() {
       {enabled && inView && (
         <LightRays
           raysOrigin="top-right"
-          raysColor="#E8A87C"
-          raysSpeed={0.35}
-          lightSpread={0.75}
-          rayLength={1.6}
-          rayDensity={0.85}
-          glow={0.35}
-          haze={0.2}
-          intensity={0.55}
-          opacity={0.28}
+          raysColor="#F97316"
+          raysSpeed={0.45}
+          lightSpread={0.7}
+          rayLength={1.75}
+          rayDensity={0.9}
+          glow={0.45}
+          haze={0.22}
+          intensity={0.65}
+          opacity={0.34}
           followMouse
-          mouseInfluence={0.06}
+          mouseInfluence={0.08}
           cursorShadow={false}
           clickPulse={false}
           maxDevicePixelRatio={1.5}

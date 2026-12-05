@@ -1,51 +1,62 @@
+"use client";
+
 import React from "react";
-import { Truck, Banknote, ShieldCheck } from "lucide-react";
+import { ShieldCheck, Truck, RefreshCw, Lock } from "lucide-react";
+import { motion, useReducedMotion } from "motion/react";
 
 const VALUE_ITEMS = [
   {
-    icon: Truck,
-    title: "2–5 day delivery nationwide",
-    description:
-      "Same-day Karachi rider handover before 17:00 PKT; free insured courier across Pakistan over Rs 70,000",
-  },
-  {
-    icon: Banknote,
-    title: "Cash on Delivery & Raast",
-    description:
-      "Inspect the outer tamper seal at your doorstep and pay in PKR, or pay online via Visa, Mastercard, or Raast",
-  },
-  {
     icon: ShieldCheck,
-    title: "Verified serial warranty",
-    description:
-      "Every unit ships from Clifton, Karachi with its manufacturer serial number stamped on your warranty invoice",
+    title: "Premium Quality",
+    description: "Top Brands & Sealed Units",
+  },
+  {
+    icon: Truck,
+    title: "Fast & Free Shipping",
+    description: "All Over Pakistan (2–5 Days)",
+  },
+  {
+    icon: RefreshCw,
+    title: "Easy Returns",
+    description: "7-Day DOA Replacement",
+  },
+  {
+    icon: Lock,
+    title: "Secure Payments",
+    description: "100% Safe COD & Checkout",
   },
 ];
 
 export default function ValuePropsStrip() {
+  const shouldReduceMotion = useReducedMotion();
+
   return (
-    <section className="bg-white border-b border-[#171717]/[0.08]">
-      <div className="mx-auto max-w-[1440px] px-6 py-12 lg:px-8">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:divide-x md:divide-[#171717]/[0.08]">
+    <section className="bg-[#0B0F17] text-white border-t border-white/[0.08] border-b border-white/[0.08]">
+      <div className="mx-auto max-w-[1440px] px-6 py-7 lg:px-8">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-white/[0.10]">
           {VALUE_ITEMS.map(({ icon: Icon, title, description }, index) => (
-            <div
+            <motion.div
               key={title}
-              className={`flex items-start gap-4 ${
-                index > 0 ? "md:pl-8" : ""
+              initial={shouldReduceMotion ? false : { opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.35, delay: index * 0.06 }}
+              className={`flex items-center gap-4 ${
+                index > 0 ? "lg:pl-8" : ""
               }`}
             >
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-[#171717]/[0.08] bg-[#F4F4F5] text-[#525252]">
-                <Icon className="h-[18px] w-[18px]" strokeWidth={1.5} aria-hidden="true" />
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#F97316]/30 bg-[#F97316]/10 text-[#F97316]">
+                <Icon className="h-6 w-6" strokeWidth={1.75} aria-hidden="true" />
               </div>
               <div className="min-w-0">
-                <h3 className="text-[15px] font-semibold leading-5 text-[#171717]">
+                <h3 className="text-[15px] font-bold leading-5 text-white">
                   {title}
                 </h3>
-                <p className="mt-1.5 text-[13px] leading-5 text-[#525252]">
+                <p className="mt-1 text-[12px] leading-4 text-[#94A3B8]">
                   {description}
                 </p>
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </div>

@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { Globe } from "lucide-react";
+import { Truck, Globe } from "lucide-react";
 import { useStore, CurrencyCode } from "@/store/useStore";
 
 const LANGUAGES = ["English", "اردو", "العربية"];
@@ -17,45 +17,39 @@ export default function TopUtilityBar() {
   };
 
   return (
-    <div className="bg-[#0F0F10] border-b border-[#EDEDED]/[0.08] text-[#A1A1A6] text-[12px] leading-4">
-      <div className="mx-auto flex h-10 max-w-[1440px] items-center justify-between gap-4 px-6 lg:px-8">
-        <p className="flex items-center gap-2 truncate text-[#A1A1A6] tabular-nums">
-          <span
-            className="hidden sm:inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-[#E05A2B]"
-            aria-hidden="true"
-          />
+    <div className="bg-gradient-to-r from-[#EA580C] via-[#F97316] to-[#EA580C] text-white text-[12px] leading-4">
+      <div className="mx-auto flex h-9 max-w-[1440px] items-center justify-between gap-4 px-6 lg:px-8">
+        <p className="flex items-center gap-2 truncate font-medium text-white tabular-nums">
+          <Truck className="h-3.5 w-3.5 shrink-0 text-white" strokeWidth={1.75} aria-hidden="true" />
           <span className="truncate sm:hidden">
-            Free COD {currency === "PKR" ? "Rs 70k+" : "$250+"}
+            Free Shipping Across Pakistan · Fast COD
           </span>
           <span className="hidden truncate sm:inline">
-            Free insured delivery over{" "}
-            <span className="font-mono font-medium text-[#EDEDED]">
-              {currency === "PKR" ? "Rs 70,000" : "$250"}
-            </span>
-            <span className="hidden lg:inline text-[#85858B]">
-              {" "}
-              · 2–5 day nationwide COD from Clifton, Karachi
+            Free Shipping Across Pakistan{" "}
+            <span className="mx-2 opacity-60">|</span>
+            <span>
+              Order Today, Get Fast Dispatch ({currency === "PKR" ? "Free over Rs 70,000" : "Free over $250"})
             </span>
           </span>
         </p>
 
-        <div className="flex shrink-0 items-center gap-4">
+        <div className="flex shrink-0 items-center gap-3">
           <Link
             href="/track-order"
-            className="hidden sm:inline-block rounded-full px-2 py-0.5 text-[#A1A1A6] transition-colors duration-150 ease-unslop hover:text-[#EDEDED] focus-visible:outline-[#EDEDED]"
+            className="hidden md:inline-block rounded-full px-2 py-0.5 font-medium text-white/95 transition-colors hover:text-white focus-visible:outline-white"
           >
-            Track order
+            Track Order
           </Link>
 
           <span
-            className="hidden sm:inline-block h-3 w-px bg-[#EDEDED]/[0.08]"
+            className="hidden md:inline-block h-3 w-px bg-white/30"
             aria-hidden="true"
           />
 
           <div
             role="group"
             aria-label="Currency selector"
-            className="inline-flex items-center rounded-full border border-[#EDEDED]/[0.10] bg-[#19191B] p-0.5 font-mono text-[11px] tabular-nums"
+            className="inline-flex items-center rounded-full bg-black/25 p-0.5 font-mono text-[11px] tabular-nums"
           >
             {(["PKR", "USD"] as CurrencyCode[]).map((code) => (
               <button
@@ -63,10 +57,10 @@ export default function TopUtilityBar() {
                 type="button"
                 aria-pressed={currency === code}
                 onClick={() => setCurrency(code)}
-                className={`rounded-full px-2.5 py-0.5 font-medium transition-colors duration-150 ease-unslop focus-visible:outline-[#EDEDED] ${
+                className={`rounded-full px-2.5 py-0.5 font-semibold transition-colors duration-150 focus-visible:outline-white ${
                   currency === code
-                    ? "bg-[#EDEDED] text-[#0F0F10]"
-                    : "text-[#85858B] hover:text-[#EDEDED]"
+                    ? "bg-white text-[#C2410C]"
+                    : "text-white/85 hover:text-white"
                 }`}
               >
                 {code}
@@ -74,19 +68,13 @@ export default function TopUtilityBar() {
             ))}
           </div>
 
-          <span className="h-3 w-px bg-[#EDEDED]/[0.08]" aria-hidden="true" />
-
           <button
             type="button"
             onClick={cycleLanguage}
             aria-label={`Switch display language (current: ${language})`}
-            className="inline-flex items-center gap-1.5 rounded-full px-1.5 py-0.5 text-[#A1A1A6] transition-colors duration-150 ease-unslop hover:text-[#EDEDED] focus-visible:outline-[#EDEDED]"
+            className="hidden sm:inline-flex items-center gap-1 rounded-full px-1.5 py-0.5 font-medium text-white/95 transition-colors hover:text-white focus-visible:outline-white"
           >
-            <Globe
-              className="h-3.5 w-3.5 text-[#85858B]"
-              strokeWidth={1.5}
-              aria-hidden="true"
-            />
+            <Globe className="h-3.5 w-3.5 text-white/90" strokeWidth={1.75} aria-hidden="true" />
             <span>{language}</span>
           </button>
         </div>

@@ -67,7 +67,7 @@ export default function Navbar() {
   const wishlistCount = mounted ? wishlist.length : 0;
 
   return (
-    <header className="sticky top-0 z-40 w-full bg-[#141415]/95 backdrop-blur-md border-b border-[#ededed]/[0.08]">
+    <header className="sticky top-0 z-40 w-full bg-[#070A10]/95 backdrop-blur-md border-b border-white/[0.08]">
       {/* Accessible contextual status announcement for screen readers */}
       <span className="sr-only" role="status" aria-atomic="true">
         {mounted
@@ -76,7 +76,7 @@ export default function Navbar() {
       </span>
 
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-6 lg:px-8">
-        {/* Left: Mobile toggle + Flat wordmark */}
+        {/* Left: Mobile toggle + Orange Brand Icon + Dual-line Wordmark */}
         <div className="flex shrink-0 items-center gap-2.5 sm:gap-3">
           <button
             type="button"
@@ -84,7 +84,7 @@ export default function Navbar() {
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-primary-nav"
             aria-label={mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"}
-            className="inline-flex lg:hidden h-10 w-10 shrink-0 items-center justify-center rounded-[8px] text-[#a1a1a6] transition-colors duration-150 ease-unslop hover:bg-[#232325] hover:text-[#ededed] focus-visible:outline-[#ededed]"
+            className="inline-flex lg:hidden h-10 w-10 shrink-0 items-center justify-center rounded-[8px] text-[#a1a1a6] transition-colors duration-150 ease-unslop hover:bg-white/[0.08] hover:text-white focus-visible:outline-[#F97316]"
           >
             {mobileMenuOpen ? (
               <X className="h-[18px] w-[18px]" strokeWidth={1.5} aria-hidden="true" />
@@ -95,26 +95,34 @@ export default function Navbar() {
 
           <Link
             href="/"
-            className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-[6px] text-[#ededed] focus-visible:outline-[#ededed]"
+            className="inline-flex shrink-0 items-center gap-2.5 whitespace-nowrap rounded-[6px] text-white focus-visible:outline-[#F97316]"
           >
-            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-[6px] border border-[#ededed]/[0.14] bg-[#19191b] font-mono text-[11px] font-medium tracking-normal text-[#ededed]">
-              MJ
+            <span className="relative flex h-9 w-7 shrink-0 items-center justify-center rounded-[7px] border-2 border-[#F97316] bg-[#F97316]/10 text-[#F97316]">
+              <span className="absolute top-1 h-0.5 w-2 rounded-full bg-[#F97316]/80" aria-hidden="true" />
+              <span className="mt-1 font-mono text-[9px] font-bold tracking-tighter text-[#F97316]">
+                MJ
+              </span>
             </span>
-            <span className="whitespace-nowrap text-[16px] sm:text-[17px] font-semibold leading-none tracking-tight text-[#ededed]">
-              M&amp;J Store
+            <span className="flex flex-col">
+              <span className="whitespace-nowrap text-[17px] sm:text-[19px] font-bold leading-none tracking-tight text-white">
+                M&amp;J Store
+              </span>
+              <span className="hidden sm:inline-block mt-1 font-mono text-[9px] tracking-[0.16em] uppercase text-[#94A3B8]">
+                Tech &amp; Accessories
+              </span>
             </span>
           </Link>
         </div>
 
-        {/* Center: Primary navigation */}
+        {/* Center: Primary navigation with active orange underline */}
         <nav aria-label="Main navigation" className="hidden lg:flex items-center gap-8 text-[14px]">
           <Link
             href="/"
             aria-current={pathname === "/" ? "page" : undefined}
-            className={`rounded-[6px] px-1 py-1 transition-colors duration-150 ease-unslop focus-visible:outline-[#ededed] ${
+            className={`relative py-2 transition-colors duration-150 ease-unslop focus-visible:outline-[#F97316] ${
               pathname === "/"
-                ? "font-medium text-[#ededed]"
-                : "text-[#a1a1a6] hover:text-[#ededed]"
+                ? "font-semibold text-white after:absolute after:inset-x-0 after:bottom-0 after:h-[2px] after:rounded-full after:bg-[#F97316]"
+                : "text-[#CBD5E1] hover:text-white"
             }`}
           >
             Home
@@ -122,10 +130,10 @@ export default function Navbar() {
           <Link
             href="/shop"
             aria-current={pathname === "/shop" ? "page" : undefined}
-            className={`rounded-[6px] px-1 py-1 transition-colors duration-150 ease-unslop focus-visible:outline-[#ededed] ${
+            className={`relative py-2 transition-colors duration-150 ease-unslop focus-visible:outline-[#F97316] ${
               pathname === "/shop"
-                ? "font-medium text-[#ededed]"
-                : "text-[#a1a1a6] hover:text-[#ededed]"
+                ? "font-semibold text-white after:absolute after:inset-x-0 after:bottom-0 after:h-[2px] after:rounded-full after:bg-[#F97316]"
+                : "text-[#CBD5E1] hover:text-white"
             }`}
           >
             Shop
@@ -243,23 +251,24 @@ export default function Navbar() {
             aria-label={`Open shopping bag, ${cartCount} ${
               cartCount === 1 ? "item" : "items"
             }`}
-            className="inline-flex h-9 items-center gap-2 rounded-[8px] border border-[#ededed]/[0.08] bg-[#232325] px-3 text-[#ededed] shadow-darkInset transition-colors duration-150 ease-unslop hover:bg-[#2b2b2e] active:scale-[0.98] focus-visible:outline-[#ededed]"
+            className="relative inline-flex h-9 w-9 items-center justify-center rounded-full text-[#CBD5E1] transition-colors duration-150 ease-unslop hover:bg-white/[0.08] hover:text-white active:scale-[0.98] focus-visible:outline-[#F97316]"
           >
             <ShoppingBag
-              className="h-[18px] w-[18px] text-[#a1a1a6]"
-              strokeWidth={1.5}
+              className="h-[19px] w-[19px]"
+              strokeWidth={1.6}
               aria-hidden="true"
             />
-            <span className="font-mono text-[12px] font-medium tabular-nums">
+            <span className="absolute -right-0.5 -top-0.5 flex h-4 min-w-[16px] items-center justify-center rounded-full bg-[#F97316] px-1 font-mono text-[10px] font-bold leading-none text-white tabular-nums">
               {cartCount}
             </span>
-            {cartCount > 0 && (
-              <span
-                className="h-1.5 w-1.5 rounded-full bg-[#e05a2b]"
-                aria-hidden="true"
-              />
-            )}
           </button>
+
+          <Link
+            href="/shop"
+            className="hidden md:inline-flex h-9 items-center justify-center rounded-full bg-gradient-to-r from-[#EA580C] to-[#F97316] px-5 text-[13px] font-semibold text-white shadow-[0_4px_16px_rgba(249,115,22,0.35)] transition-[transform,filter] duration-150 hover:brightness-110 active:scale-[0.98]"
+          >
+            Shop Now
+          </Link>
         </div>
       </div>
 

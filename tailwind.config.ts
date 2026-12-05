@@ -12,6 +12,7 @@ const config: Config = {
         sans: ["var(--font-jakarta)", "Plus Jakarta Sans", "system-ui", "sans-serif"],
         mono: ["var(--font-jetbrains)", "ui-monospace", "SFMono-Regular", "monospace"],
         urdu: ["var(--font-urdu)", "Noto Nastaliq Urdu", "serif"],
+        script: ["var(--font-script)", "Caveat", "cursive"],
       },
       colors: {
         graphite: {
