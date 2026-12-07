@@ -263,9 +263,9 @@ export default function ProductDetailClient({
                         type="button"
                         aria-pressed={active}
                         onClick={() => setSelectedColor(color.name)}
-                        className={`inline-flex h-9 items-center gap-2 rounded-full border px-3.5 text-[13px] transition-colors duration-150 ease-unslop ${
+                        className={`inline-flex h-9 items-center gap-2 rounded-[8px] border px-3 text-[13px] transition-colors duration-150 ease-unslop ${
                           active
-                            ? "border-[#e05a2b] bg-[#e05a2b]/[0.06] font-medium text-[#171717]"
+                            ? "border-[#171717] bg-[#fafafa] font-medium text-[#171717]"
                             : "border-[#171717]/[0.12] bg-white text-[#525252] hover:border-[#171717]/[0.28]"
                         }`}
                       >
@@ -298,10 +298,10 @@ export default function ProductDetailClient({
                         type="button"
                         aria-pressed={active}
                         onClick={() => setSelectedVariant(variant)}
-                        className={`h-9 rounded-full border px-4 text-[13px] transition-colors duration-150 ease-unslop ${
+                        className={`h-9 rounded-[8px] border px-3.5 text-[13px] transition-colors duration-150 ease-unslop ${
                           active
                             ? "border-[#171717] bg-[#171717] font-medium text-white"
-                            : "border-[#171717]/[0.12] bg-white text-[#525252] hover:border-[#e05a2b]/60"
+                            : "border-[#171717]/[0.12] bg-white text-[#525252] hover:border-[#171717]/[0.28]"
                         }`}
                       >
                         {variant}
@@ -313,12 +313,12 @@ export default function ProductDetailClient({
             )}
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <div className="inline-flex h-11 items-center rounded-full border border-[#171717]/[0.12] bg-[#fafafa] p-1">
+              <div className="inline-flex h-11 items-center rounded-[8px] border border-[#171717]/[0.12] bg-[#fafafa] p-1">
                 <button
                   type="button"
                   onClick={() => setQuantity((q) => Math.max(1, q - 1))}
                   aria-label="Decrease quantity"
-                  className="flex h-9 w-9 items-center justify-center rounded-full text-[#525252] hover:bg-[#ececee] hover:text-[#171717]"
+                  className="flex h-9 w-9 items-center justify-center rounded-[6px] text-[#525252] hover:bg-[#ececee] hover:text-[#171717]"
                 >
                   <Minus className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
                 </button>
@@ -329,7 +329,7 @@ export default function ProductDetailClient({
                   type="button"
                   onClick={() => setQuantity((q) => q + 1)}
                   aria-label="Increase quantity"
-                  className="flex h-9 w-9 items-center justify-center rounded-full text-[#525252] hover:bg-[#ececee] hover:text-[#171717]"
+                  className="flex h-9 w-9 items-center justify-center rounded-[6px] text-[#525252] hover:bg-[#ececee] hover:text-[#171717]"
                 >
                   <Plus className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
                 </button>
@@ -346,7 +346,7 @@ export default function ProductDetailClient({
                     true
                   )
                 }
-                className="inline-flex h-11 flex-1 min-w-[160px] items-center justify-center gap-2 rounded-full bg-[#171717] px-6 text-[14px] font-medium text-white transition-[background-color,transform] duration-150 ease-unslop hover:bg-[#e05a2b] active:scale-[0.98]"
+                className="inline-flex h-11 flex-1 min-w-[160px] items-center justify-center gap-2 rounded-[8px] bg-[#171717] px-6 text-[14px] font-medium text-white transition-[background-color,transform] duration-150 ease-unslop hover:bg-[#262626] active:scale-[0.98]"
               >
                 <ShoppingBag className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
                 <span>Add to bag</span>
@@ -357,10 +357,10 @@ export default function ProductDetailClient({
                 aria-pressed={isWishlisted}
                 onClick={() => toggleWishlist(product.id)}
                 aria-label={isWishlisted ? "Remove from saved items" : "Save item"}
-                className={`flex h-11 w-11 items-center justify-center rounded-full border transition-colors duration-150 ease-unslop ${
+                className={`flex h-11 w-11 items-center justify-center rounded-[8px] border transition-colors duration-150 ease-unslop ${
                   isWishlisted
-                    ? "border-[#e05a2b] bg-[#e05a2b] text-white"
-                    : "border-[#171717]/[0.12] bg-white text-[#525252] hover:border-[#e05a2b] hover:text-[#c2410c]"
+                    ? "border-[#171717] bg-[#171717] text-white"
+                    : "border-[#171717]/[0.12] bg-white text-[#525252] hover:border-[#171717]/[0.28] hover:text-[#171717]"
                 }`}
               >
                 <Heart
@@ -377,7 +377,7 @@ export default function ProductDetailClient({
               <button
                 type="button"
                 onClick={handleBuyNow}
-                className="inline-flex h-11 w-full items-center justify-center rounded-full border border-[#171717]/[0.16] bg-[#fafafa] px-5 text-[14px] font-medium text-[#171717] transition-[background-color,transform] duration-150 ease-unslop hover:border-[#e05a2b] hover:bg-[#f4f4f5] active:scale-[0.98]"
+                className="inline-flex h-11 w-full items-center justify-center rounded-[8px] border border-[#171717]/[0.16] bg-[#fafafa] px-5 text-[14px] font-medium text-[#171717] transition-[background-color,transform] duration-150 ease-unslop hover:border-[#171717]/[0.28] hover:bg-[#f4f4f5] active:scale-[0.98]"
               >
                 Buy now (COD / Card)
               </button>
@@ -387,17 +387,17 @@ export default function ProductDetailClient({
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full border border-[#171717]/[0.16] bg-white px-5 text-[14px] font-medium text-[#171717] transition-colors duration-150 ease-unslop hover:border-[#e05a2b] hover:text-[#c2410c]"
+                className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-[8px] border border-[#171717]/[0.16] bg-white px-5 text-[14px] font-medium text-[#171717] transition-colors duration-150 ease-unslop hover:border-[#171717]/[0.28] hover:bg-[#fafafa]"
               >
-                <MessageCircle className="h-4 w-4 text-[#e05a2b]" strokeWidth={1.75} aria-hidden="true" />
+                <MessageCircle className="h-4 w-4 text-[#c2410c]" strokeWidth={1.5} aria-hidden="true" />
                 <span>Order via WhatsApp</span>
               </a>
             </div>
 
-            <div className="mt-8 grid grid-cols-1 gap-3 rounded-2xl border border-[#171717]/[0.08] bg-[#fafafa] p-4 sm:grid-cols-3 text-[12px] text-[#525252]">
+            <div className="mt-8 grid grid-cols-1 gap-3 rounded-[12px] border border-[#171717]/[0.08] bg-[#fafafa] p-4 sm:grid-cols-3 text-[12px] text-[#525252]">
               <div className="flex items-center gap-2">
                 <Truck
-                  className="h-4 w-4 shrink-0 text-[#c2410c]"
+                  className="h-4 w-4 shrink-0 text-[#737373]"
                   strokeWidth={1.5}
                   aria-hidden="true"
                 />
@@ -405,7 +405,7 @@ export default function ProductDetailClient({
               </div>
               <div className="flex items-center gap-2">
                 <ShieldCheck
-                  className="h-4 w-4 shrink-0 text-[#c2410c]"
+                  className="h-4 w-4 shrink-0 text-[#737373]"
                   strokeWidth={1.5}
                   aria-hidden="true"
                 />
@@ -413,7 +413,7 @@ export default function ProductDetailClient({
               </div>
               <div className="flex items-center gap-2">
                 <RotateCcw
-                  className="h-4 w-4 shrink-0 text-[#c2410c]"
+                  className="h-4 w-4 shrink-0 text-[#737373]"
                   strokeWidth={1.5}
                   aria-hidden="true"
                 />
@@ -447,7 +447,7 @@ export default function ProductDetailClient({
                   type="button"
                   onClick={() => setActiveTab(tab.id)}
                   onKeyDown={(e) => handleTabKeyDown(e, idx)}
-                  className={`h-9 rounded-full px-4 text-[13px] font-medium transition-colors duration-150 ease-unslop ${
+                  className={`h-9 rounded-[8px] px-4 text-[13px] font-medium transition-colors duration-150 ease-unslop ${
                     active
                       ? "bg-[#171717] text-white"
                       : "bg-[#f4f4f5] text-[#525252] hover:text-[#171717]"
@@ -484,7 +484,7 @@ export default function ProductDetailClient({
                 id="panel-specs"
                 role="tabpanel"
                 aria-labelledby="tab-specs"
-                className="max-w-3xl overflow-hidden rounded-2xl border border-[#171717]/[0.08]"
+                className="max-w-3xl overflow-hidden rounded-[12px] border border-[#171717]/[0.08]"
               >
                 <dl className="divide-y divide-[#171717]/[0.08]">
                   {product.specs.map((spec, idx) => (
@@ -517,7 +517,7 @@ export default function ProductDetailClient({
                   {reviews.map((rev) => (
                     <div
                       key={rev.id}
-                      className="rounded-2xl border border-[#171717]/[0.08] bg-[#fafafa] p-5"
+                      className="rounded-[12px] border border-[#171717]/[0.08] bg-[#fafafa] p-5"
                     >
                       <div className="flex items-center justify-between font-mono text-[12px] text-[#737373] tabular-nums">
                         <span>{rev.rating}.0 / 5.0</span>
@@ -547,7 +547,7 @@ export default function ProductDetailClient({
                   <form
                     onSubmit={handleReviewSubmit}
                     noValidate
-                    className="rounded-2xl border border-[#171717]/[0.08] bg-white p-6"
+                    className="rounded-[12px] border border-[#171717]/[0.08] bg-white p-6"
                   >
                     <h4 className="text-[15px] font-medium text-[#171717]">
                       Add a purchase review
@@ -579,7 +579,7 @@ export default function ProductDetailClient({
                             if (reviewError) setReviewError("");
                           }}
                           placeholder="Your name"
-                          className="mt-1 h-10 w-full rounded-xl border border-[#171717]/[0.12] px-3 text-[14px] focus:border-[#e05a2b] focus:outline-none"
+                          className="mt-1 h-10 w-full rounded-[8px] border border-[#171717]/[0.12] px-3 text-[14px] focus:border-[#171717] focus:outline-none"
                         />
                       </div>
 
@@ -596,7 +596,7 @@ export default function ProductDetailClient({
                           value={reviewTitle}
                           onChange={(e) => setReviewTitle(e.target.value)}
                           placeholder="Headline"
-                          className="mt-1 h-10 w-full rounded-xl border border-[#171717]/[0.12] px-3 text-[14px] focus:border-[#e05a2b] focus:outline-none"
+                          className="mt-1 h-10 w-full rounded-[8px] border border-[#171717]/[0.12] px-3 text-[14px] focus:border-[#171717] focus:outline-none"
                         />
                       </div>
 
@@ -616,13 +616,13 @@ export default function ProductDetailClient({
                             if (reviewError) setReviewError("");
                           }}
                           placeholder="Details about the unit and courier experience"
-                          className="mt-1 w-full rounded-xl border border-[#171717]/[0.12] p-3 text-[14px] focus:border-[#e05a2b] focus:outline-none"
+                          className="mt-1 w-full rounded-[8px] border border-[#171717]/[0.12] p-3 text-[14px] focus:border-[#171717] focus:outline-none"
                         />
                       </div>
 
                       <button
                         type="submit"
-                        className="h-10 w-full rounded-full bg-[#171717] px-5 text-[13px] font-medium text-white transition-colors duration-150 ease-unslop hover:bg-[#e05a2b]"
+                        className="h-10 w-full rounded-[8px] bg-[#171717] px-5 text-[13px] font-medium text-white transition-colors duration-150 ease-unslop hover:bg-[#262626]"
                       >
                         Post review
                       </button>
@@ -642,7 +642,7 @@ export default function ProductDetailClient({
               </h2>
               <Link
                 href="/shop"
-                className="inline-flex h-9 items-center rounded-full border border-[#171717]/[0.12] px-4 text-[13px] font-medium text-[#171717] transition-colors hover:border-[#e05a2b] hover:bg-[#f4f4f5]"
+                className="inline-flex h-9 items-center rounded-[8px] border border-[#171717]/[0.12] px-4 text-[13px] font-medium text-[#171717] transition-colors hover:border-[#171717]/[0.24] hover:bg-[#f4f4f5]"
               >
                 View all
               </Link>
@@ -678,7 +678,7 @@ export default function ProductDetailClient({
                 true
               )
             }
-            className="inline-flex h-11 flex-1 max-w-[200px] items-center justify-center gap-2 rounded-full bg-[#171717] px-5 text-[14px] font-medium text-white transition-colors hover:bg-[#e05a2b] active:scale-[0.98]"
+            className="inline-flex h-11 flex-1 max-w-[200px] items-center justify-center gap-2 rounded-[8px] bg-[#171717] px-5 text-[14px] font-medium text-white transition-colors hover:bg-[#262626] active:scale-[0.98]"
           >
             <ShoppingBag className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
             <span>Add to bag</span>

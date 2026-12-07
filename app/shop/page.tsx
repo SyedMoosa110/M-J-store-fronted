@@ -193,7 +193,7 @@ function ShopContent() {
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Model or SKU"
-            className="h-9 w-full rounded-full border border-[#171717]/[0.12] bg-[#fafafa] pl-9 pr-8 text-[14px] text-[#171717] placeholder:text-[#737373] focus:border-[#e05a2b] focus:bg-white focus:outline-none"
+            className="h-9 w-full rounded-[8px] border border-[#171717]/[0.12] bg-[#fafafa] pl-9 pr-8 text-[14px] text-[#171717] placeholder:text-[#737373] focus:border-[#171717] focus:bg-white focus:outline-none"
           />
           {searchQuery && (
             <button
@@ -223,7 +223,7 @@ function ShopContent() {
                   type="button"
                   aria-pressed={active}
                   onClick={() => setSelectedCategory(cat)}
-                  className={`flex h-9 w-full items-center justify-between rounded-full px-3.5 text-[14px] transition-colors duration-150 ease-unslop ${
+                  className={`flex h-9 w-full items-center justify-between rounded-[8px] px-3 text-[14px] transition-colors duration-150 ease-unslop ${
                     active
                       ? "bg-[#171717] font-medium text-white"
                       : "text-[#525252] hover:bg-[#fafafa] hover:text-[#171717]"
@@ -232,7 +232,7 @@ function ShopContent() {
                   <span>{cat === "All" ? "All hardware" : cat}</span>
                   <span
                     className={`font-mono text-[12px] tabular-nums ${
-                      active ? "text-[#e05a2b]" : "text-[#737373]"
+                      active ? "text-[#a1a1a6]" : "text-[#737373]"
                     }`}
                   >
                     {count}
@@ -261,7 +261,7 @@ function ShopContent() {
           step={50}
           value={maxPrice}
           onChange={(e) => setMaxPrice(Number(e.target.value))}
-          className="mt-3 h-1.5 w-full cursor-pointer appearance-none rounded-full bg-[#ececee] accent-[#e05a2b]"
+          className="mt-3 h-1.5 w-full cursor-pointer appearance-none rounded-[4px] bg-[#ececee] accent-[#171717]"
         />
         <div className="mt-2 flex justify-between font-mono text-[11px] text-[#737373] tabular-nums">
           <span>{formatMoney(100, currency)}</span>
@@ -280,10 +280,10 @@ function ShopContent() {
                 type="button"
                 aria-pressed={active}
                 onClick={() => setSelectedBrand(brand)}
-                className={`rounded-full border px-3 py-1 text-[12px] transition-colors duration-150 ease-unslop ${
+                className={`rounded-[6px] border px-2.5 py-1 text-[12px] transition-colors duration-150 ease-unslop ${
                   active
                     ? "border-[#171717] bg-[#171717] font-medium text-white"
-                    : "border-[#171717]/[0.10] bg-white text-[#525252] hover:border-[#e05a2b]/60 hover:text-[#171717]"
+                    : "border-[#171717]/[0.10] bg-white text-[#525252] hover:border-[#171717]/[0.24] hover:text-[#171717]"
                 }`}
               >
                 {brand}
@@ -293,7 +293,7 @@ function ShopContent() {
         </div>
       </div>
 
-      <div className="rounded-2xl border border-[#171717]/[0.08] bg-[#fafafa] p-3.5">
+      <div className="rounded-[12px] border border-[#171717]/[0.08] bg-[#fafafa] p-3.5">
         <label className="flex cursor-pointer items-center justify-between gap-3">
           <div>
             <p className="text-[13px] font-medium text-[#171717]">
@@ -316,9 +316,9 @@ function ShopContent() {
         <button
           type="button"
           onClick={resetAllFilters}
-          className="inline-flex h-9 w-full items-center justify-center gap-2 rounded-full border border-[#171717]/[0.12] bg-white px-4 text-[13px] font-medium text-[#171717] transition-colors duration-150 ease-unslop hover:border-[#e05a2b]/50 hover:bg-[#f4f4f5]"
+          className="inline-flex h-9 w-full items-center justify-center gap-2 rounded-[8px] border border-[#171717]/[0.12] bg-white px-4 text-[13px] font-medium text-[#171717] transition-colors duration-150 ease-unslop hover:border-[#171717]/[0.24] hover:bg-[#f4f4f5]"
         >
-          <RotateCcw className="h-4 w-4 text-[#c2410c]" strokeWidth={1.5} aria-hidden="true" />
+          <RotateCcw className="h-4 w-4 text-[#525252]" strokeWidth={1.5} aria-hidden="true" />
           <span>Reset filters</span>
         </button>
       )}
@@ -365,7 +365,7 @@ function ShopContent() {
             <button
               type="button"
               onClick={() => setMobileFiltersOpen(true)}
-              className="inline-flex h-9 items-center gap-2 rounded-full border border-[#171717]/[0.12] px-4 text-[13px] font-medium text-[#171717] transition-colors hover:border-[#e05a2b]/60 lg:hidden"
+              className="inline-flex h-9 items-center gap-2 rounded-[8px] border border-[#171717]/[0.12] px-3.5 text-[13px] font-medium text-[#171717] transition-colors hover:border-[#171717]/[0.24] lg:hidden"
             >
               <SlidersHorizontal
                 className="h-4 w-4 text-[#737373]"
@@ -394,14 +394,14 @@ function ShopContent() {
             <div
               role="group"
               aria-label="Catalog view layout"
-              className="hidden sm:inline-flex items-center rounded-full border border-[#171717]/[0.12] bg-[#fafafa] p-0.5"
+              className="hidden sm:inline-flex items-center rounded-[8px] border border-[#171717]/[0.12] bg-[#fafafa] p-0.5"
             >
               <button
                 type="button"
                 aria-pressed={viewMode === "grid"}
                 aria-label="Grid view"
                 onClick={() => setViewMode("grid")}
-                className={`flex h-7 w-8 items-center justify-center rounded-full transition-colors duration-150 ease-unslop ${
+                className={`flex h-7 w-8 items-center justify-center rounded-[6px] transition-colors duration-150 ease-unslop ${
                   viewMode === "grid"
                     ? "bg-white text-[#171717] shadow-subtle"
                     : "text-[#737373] hover:text-[#171717]"
@@ -414,7 +414,7 @@ function ShopContent() {
                 aria-pressed={viewMode === "list"}
                 aria-label="Compact specification list view"
                 onClick={() => setViewMode("list")}
-                className={`flex h-7 w-8 items-center justify-center rounded-full transition-colors duration-150 ease-unslop ${
+                className={`flex h-7 w-8 items-center justify-center rounded-[6px] transition-colors duration-150 ease-unslop ${
                   viewMode === "list"
                     ? "bg-white text-[#171717] shadow-subtle"
                     : "text-[#737373] hover:text-[#171717]"
@@ -432,7 +432,7 @@ function ShopContent() {
                 id="sort-select"
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value as SortOption)}
-                className="h-9 rounded-full border border-[#171717]/[0.12] bg-white px-4 text-[13px] font-medium text-[#171717] focus:border-[#e05a2b] focus:outline-none"
+                className="h-9 rounded-[8px] border border-[#171717]/[0.12] bg-white px-3 text-[13px] font-medium text-[#171717] focus:border-[#171717] focus:outline-none"
               >
                 <option value="featured">Featured</option>
                 <option value="recommended">Recommended</option>
@@ -453,16 +453,16 @@ function ShopContent() {
                 type="button"
                 onClick={chip.onClear}
                 aria-label={`Remove filter ${chip.label}`}
-                className="inline-flex h-8 items-center gap-1.5 rounded-full border border-[#171717]/[0.12] bg-[#fafafa] px-3 text-[12px] text-[#171717] transition-colors duration-150 ease-unslop hover:border-[#e05a2b]/60 hover:bg-[#f4f4f5]"
+                className="inline-flex h-8 items-center gap-1.5 rounded-[6px] border border-[#171717]/[0.12] bg-[#fafafa] px-2.5 text-[12px] text-[#171717] transition-colors duration-150 ease-unslop hover:border-[#171717]/[0.24] hover:bg-[#f4f4f5]"
               >
                 <span className="whitespace-nowrap">{chip.label}</span>
-                <X className="h-3.5 w-3.5 text-[#c2410c]" strokeWidth={1.5} aria-hidden="true" />
+                <X className="h-3.5 w-3.5 text-[#737373]" strokeWidth={1.5} aria-hidden="true" />
               </button>
             ))}
             <button
               type="button"
               onClick={resetAllFilters}
-              className="px-2 py-1 text-[12px] text-[#737373] underline underline-offset-4 hover:text-[#c2410c]"
+              className="px-2 py-1 text-[12px] text-[#737373] underline underline-offset-4 hover:text-[#171717]"
             >
               Clear all
             </button>
@@ -476,7 +476,7 @@ function ShopContent() {
 
           <div className="lg:col-span-9">
             {filteredProducts.length === 0 ? (
-              <div className="flex flex-col items-center justify-center rounded-2xl border border-[#171717]/[0.08] bg-[#fafafa] px-6 py-20 text-center">
+              <div className="flex flex-col items-center justify-center rounded-[12px] border border-[#171717]/[0.08] bg-[#fafafa] px-6 py-20 text-center">
                 <h3 className="text-[18px] font-medium text-[#171717]">
                   No matching items in stock
                 </h3>
@@ -487,7 +487,7 @@ function ShopContent() {
                 <button
                   type="button"
                   onClick={resetAllFilters}
-                  className="mt-6 h-10 rounded-full bg-[#171717] px-6 text-[14px] font-medium text-white transition-colors duration-150 ease-unslop hover:bg-[#e05a2b]"
+                  className="mt-6 h-10 rounded-[8px] bg-[#171717] px-5 text-[14px] font-medium text-white transition-colors duration-150 ease-unslop hover:bg-[#262626]"
                 >
                   Clear filters
                 </button>
@@ -500,7 +500,7 @@ function ShopContent() {
               </div>
             ) : (
               /* Spec-dense comparison list view */
-              <div className="divide-y divide-[#171717]/[0.08] overflow-hidden rounded-2xl border border-[#171717]/[0.08]">
+              <div className="divide-y divide-[#171717]/[0.08] overflow-hidden rounded-[12px] border border-[#171717]/[0.08]">
                 {filteredProducts.map((product) => {
                   const isOnSale = Boolean(
                     product.oldPrice && product.oldPrice > product.price
@@ -513,12 +513,12 @@ function ShopContent() {
                       <div className="flex items-start gap-4 min-w-0">
                         <Link
                           href={`/product/${product.slug}`}
-                          className="h-20 w-20 shrink-0 overflow-hidden rounded-xl border border-[#171717]/[0.08] bg-[#f4f4f5]"
+                          className="h-20 w-20 shrink-0 overflow-hidden rounded-[8px] border border-[#171717]/[0.08] bg-[#f4f4f5] p-1.5"
                         >
                           <img
                             src={product.images[0]}
                             alt={product.title}
-                            className="h-full w-full object-cover"
+                            className="h-full w-full object-contain"
                           />
                         </Link>
                         <div className="min-w-0">
@@ -527,7 +527,7 @@ function ShopContent() {
                           </p>
                           <Link
                             href={`/product/${product.slug}`}
-                            className="mt-0.5 block truncate text-[15px] font-medium text-[#171717] hover:text-[#c2410c]"
+                            className="mt-0.5 block truncate text-[15px] font-medium text-[#171717] hover:underline hover:underline-offset-4"
                           >
                             {product.title}
                           </Link>
@@ -553,7 +553,7 @@ function ShopContent() {
                           <button
                             type="button"
                             onClick={() => openQuickView(product)}
-                            className="h-8 rounded-full border border-[#171717]/[0.12] bg-white px-3.5 text-[12px] font-medium text-[#171717] hover:bg-[#f4f4f5]"
+                            className="h-8 rounded-[8px] border border-[#171717]/[0.12] bg-white px-3 text-[12px] font-medium text-[#171717] hover:bg-[#f4f4f5]"
                           >
                             Quick view
                           </button>
@@ -564,7 +564,7 @@ function ShopContent() {
                                 ? router.push(`/product/${product.slug}`)
                                 : addToCart(product, 1)
                             }
-                            className="inline-flex h-8 items-center gap-1 rounded-full bg-[#171717] px-3.5 text-[12px] font-medium text-white transition-colors hover:bg-[#e05a2b]"
+                            className="inline-flex h-8 items-center gap-1 rounded-[8px] bg-[#171717] px-3 text-[12px] font-medium text-white transition-colors hover:bg-[#262626]"
                           >
                             <Plus className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
                             <span>{product.hasOptions ? "Options" : "Add"}</span>
@@ -605,7 +605,7 @@ function ShopContent() {
                 type="button"
                 onClick={() => setMobileFiltersOpen(false)}
                 aria-label="Close filters"
-                className="flex h-8 w-8 items-center justify-center rounded-full text-[#525252] hover:bg-[#f4f4f5]"
+                className="flex h-8 w-8 items-center justify-center rounded-[8px] text-[#525252] hover:bg-[#f4f4f5]"
               >
                 <X className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
               </button>

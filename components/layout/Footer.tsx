@@ -79,10 +79,10 @@ export default function Footer() {
               href="/"
               className="inline-flex items-center gap-2.5 text-[#EDEDED]"
             >
-              <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#EDEDED]/[0.14] bg-[#19191B] font-mono text-[11px] font-medium text-[#EDEDED]">
+              <span className="flex h-7 w-7 items-center justify-center rounded-[6px] border border-[#EDEDED]/[0.14] bg-[#19191B] font-mono text-[11px] font-medium text-[#EDEDED]">
                 MJ
               </span>
-              <span className="text-[17px] font-semibold leading-none tracking-tight text-[#EDEDED]">
+              <span className="text-[17px] font-medium leading-none tracking-tight text-[#EDEDED]">
                 M&amp;J Store
               </span>
             </Link>
@@ -113,7 +113,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-[13px] font-semibold text-[#EDEDED]">
+            <h4 className="text-[13px] font-medium text-[#EDEDED]">
               Information
             </h4>
             <ul className="mt-4 space-y-2 text-[14px]">
@@ -161,7 +161,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-[13px] font-semibold text-[#EDEDED]">Store</h4>
+            <h4 className="text-[13px] font-medium text-[#EDEDED]">Store</h4>
             <ul className="mt-4 space-y-2 text-[14px]">
               <li>
                 <Link
@@ -207,7 +207,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-[13px] font-semibold text-[#EDEDED]">
+            <h4 className="text-[13px] font-medium text-[#EDEDED]">
               Categories
             </h4>
             <ul className="mt-4 space-y-2 text-[14px]">
@@ -231,7 +231,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-[13px] font-semibold text-[#EDEDED]">
+            <h4 className="text-[13px] font-medium text-[#EDEDED]">
               Dispatch &amp; payment
             </h4>
             <p className="mt-4 text-[13px] leading-5 text-[#A1A1A6]">
@@ -250,7 +250,7 @@ export default function Footer() {
               {["COD", "Visa", "Mastercard", "Safepay", "Raast"].map((m) => (
                 <span
                   key={m}
-                  className="rounded-full border border-[#EDEDED]/[0.08] bg-[#19191B] px-2.5 py-1"
+                  className="rounded-[6px] border border-[#EDEDED]/[0.08] bg-[#19191B] px-2.5 py-1"
                 >
                   {m}
                 </span>
@@ -270,7 +270,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label={label}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border border-[#EDEDED]/[0.08] bg-[#19191B] text-[#85858B] transition-colors duration-150 ease-unslop hover:border-[#E05A2B] hover:text-[#EDEDED]"
+                  className="flex h-9 w-9 items-center justify-center rounded-[8px] border border-[#EDEDED]/[0.08] bg-[#19191B] text-[#85858B] transition-colors duration-150 ease-unslop hover:border-[#EDEDED]/[0.24] hover:text-[#EDEDED]"
                 >
                   <Icon className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
                 </a>
@@ -280,7 +280,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-[#EDEDED]/[0.08] bg-[#0A0A0B]">
+      <div className="border-t border-[#EDEDED]/[0.08] bg-[#0F0F10]">
         <div className="mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-3 px-6 pt-5 pb-20 text-[12px] text-[#85858B] sm:flex-row sm:py-5 sm:pr-64 lg:px-8 lg:pr-72">
           <p className="tabular-nums">
             © {new Date().getFullYear()}{" "}

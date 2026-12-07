@@ -160,11 +160,11 @@ export default function SearchModal() {
                   onClick={closeSearch}
                   className="flex items-center gap-3 rounded-[10px] border border-[#171717]/[0.08] p-2 transition-colors duration-150 ease-unslop hover:bg-[#f4f4f5]"
                 >
-                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-[6px] bg-[#f4f4f5]">
+                  <div className="h-14 w-14 shrink-0 overflow-hidden rounded-[6px] bg-[#f4f4f5] p-1">
                     <img
                       src={product.images[0]}
                       alt={product.title}
-                      className="h-full w-full object-cover"
+                      className="h-full w-full object-contain"
                     />
                   </div>
                   <div className="min-w-0 flex-1">

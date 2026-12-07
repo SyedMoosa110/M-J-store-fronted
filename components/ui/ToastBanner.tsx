@@ -21,17 +21,15 @@ export default function ToastBanner() {
     <div
       role="status"
       aria-live="polite"
-      className="fixed right-5 top-24 z-50 flex items-center gap-2.5 rounded-full border border-[#ededed]/[0.12] bg-[#19191b] px-4 py-2.5 text-[13px] font-medium text-[#ededed] shadow-floating"
+      className="fixed right-5 top-24 z-50 flex items-center gap-2.5 rounded-[10px] border border-[#ededed]/[0.10] bg-[#141415] px-3.5 py-2.5 text-[13px] font-medium text-[#ededed] shadow-floating"
     >
-      <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#e05a2b]/15 text-[#e05a2b]">
-        <Check className="h-3.5 w-3.5" strokeWidth={2} />
-      </span>
+      <Check className="h-4 w-4 text-[#4cc38a]" strokeWidth={1.5} />
       <span>{toastMessage}</span>
       <button
         type="button"
         onClick={clearToast}
         aria-label="Dismiss notification"
-        className="ml-1 flex h-6 w-6 items-center justify-center rounded-full text-[#85858b] transition-colors duration-150 ease-unslop hover:bg-white/10 hover:text-[#ededed]"
+        className="ml-1 flex h-6 w-6 items-center justify-center rounded-[6px] text-[#85858b] transition-colors duration-150 ease-unslop hover:bg-[#232325] hover:text-[#ededed]"
       >
         <X className="h-3.5 w-3.5" strokeWidth={1.5} />
       </button>

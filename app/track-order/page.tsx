@@ -83,7 +83,7 @@ function TrackOrderContent() {
           </div>
           <button
             type="submit"
-            className="h-11 rounded-full bg-[#171717] px-6 text-[14px] font-medium text-white transition-colors hover:bg-[#e05a2b]"
+            className="h-11 rounded-[8px] bg-[#171717] px-5 text-[14px] font-medium text-white transition-colors hover:bg-[#262626]"
           >
             Check status
           </button>

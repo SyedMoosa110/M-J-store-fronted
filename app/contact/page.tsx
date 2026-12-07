@@ -27,7 +27,7 @@ export default function ContactPage() {
           <p className="font-mono text-[12px] text-[#85858B]">
             Karachi showroom &amp; support desk
           </p>
-          <h1 className="mt-2 text-[28px] sm:text-[36px] font-semibold tracking-[-0.02em]">
+          <h1 className="mt-2 text-[28px] sm:text-[36px] font-medium tracking-[-0.02em]">
             Contact M&amp;J Store
           </h1>
           <p className="mt-2 max-w-xl text-[14px] text-[#A1A1A6]">
@@ -68,13 +68,13 @@ export default function ContactPage() {
             ].map(({ icon: Icon, title, line1, line2 }) => (
               <div
                 key={title}
-                className="flex items-start gap-3.5 rounded-2xl border border-[#171717]/[0.08] bg-[#FAFAFA] p-5"
+                className="flex items-start gap-3.5 rounded-[12px] border border-[#171717]/[0.08] bg-[#FAFAFA] p-5"
               >
-                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-[#171717]/[0.08] bg-white text-[#525252]">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[8px] border border-[#171717]/[0.08] bg-white text-[#525252]">
                   <Icon className="h-[18px] w-[18px]" strokeWidth={1.5} />
                 </div>
                 <div>
-                  <h3 className="text-[14px] font-semibold text-[#171717]">
+                  <h3 className="text-[14px] font-medium text-[#171717]">
                     {title}
                   </h3>
                   <p className="mt-0.5 text-[14px] text-[#171717]">{line1}</p>
@@ -87,7 +87,7 @@ export default function ContactPage() {
               href={getWhatsAppOrderUrl("Assalam-o-Alaikum M&J Store Karachi, I have a question.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-12 items-center justify-center gap-2 rounded-full bg-[#171717] px-6 text-[14px] font-medium text-white transition-colors duration-150 ease-unslop hover:bg-[#C2410C]"
+              className="flex h-11 items-center justify-center gap-2 rounded-[8px] bg-[#171717] px-5 text-[14px] font-medium text-white transition-colors duration-150 ease-unslop hover:bg-[#262626]"
             >
               <MessageCircle className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
               <span>Chat on WhatsApp</span>
@@ -196,8 +196,8 @@ export default function ContactPage() {
           id="showroom"
           className="mt-16 grid grid-cols-1 gap-6 border-t border-[#171717]/[0.08] pt-12 md:grid-cols-2 lg:grid-cols-4"
         >
-          <section id="shipping" className="rounded-2xl border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
-            <h3 className="text-[15px] font-semibold text-[#171717]">
+          <section id="shipping" className="rounded-[12px] border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
+            <h3 className="text-[15px] font-medium text-[#171717]">
               2–5 day delivery policy
             </h3>
             <p className="mt-2 text-[13px] leading-5 text-[#525252]">
@@ -207,8 +207,8 @@ export default function ContactPage() {
             </p>
           </section>
 
-          <section id="warranty" className="rounded-2xl border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
-            <h3 className="text-[15px] font-semibold text-[#171717]">
+          <section id="warranty" className="rounded-[12px] border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
+            <h3 className="text-[15px] font-medium text-[#171717]">
               Warranty verification
             </h3>
             <p className="mt-2 text-[13px] leading-5 text-[#525252]">
@@ -218,8 +218,8 @@ export default function ContactPage() {
             </p>
           </section>
 
-          <section id="returns" className="rounded-2xl border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
-            <h3 className="text-[15px] font-semibold text-[#171717]">
+          <section id="returns" className="rounded-[12px] border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
+            <h3 className="text-[15px] font-medium text-[#171717]">
               7-day DOA replacement
             </h3>
             <p className="mt-2 text-[13px] leading-5 text-[#525252]">
@@ -229,8 +229,8 @@ export default function ContactPage() {
             </p>
           </section>
 
-          <section id="privacy" className="rounded-2xl border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
-            <h3 id="terms" className="text-[15px] font-semibold text-[#171717]">
+          <section id="privacy" className="rounded-[12px] border border-[#171717]/[0.08] bg-[#FAFAFA] p-6">
+            <h3 id="terms" className="text-[15px] font-medium text-[#171717]">
               Privacy &amp; terms
             </h3>
             <p className="mt-2 text-[13px] leading-5 text-[#525252]">
